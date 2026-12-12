@@ -1,0 +1,131 @@
+{
+ "mode": "binary",
+ "seed": 913,
+ "steps": 885,
+ "batch": 256,
+ "params": 4853007,
+ "train_s": 1.0259154999999964,
+ "loss_curve": [
+  [
+   1,
+   0.6686688661575317
+  ],
+  [
+   10,
+   0.5080357789993286
+  ],
+  [
+   40,
+   0.4444354176521301
+  ],
+  [
+   80,
+   0.44296082854270935
+  ],
+  [
+   120,
+   0.44697484374046326
+  ],
+  [
+   885,
+   0.42714497447013855
+  ]
+ ],
+ "train_dense_flops_est": 893480140800,
+ "infer_dense_flops_per_token_est": 1314560,
+ "hard_decode_pipeline_ms_median": 0.2611,
+ "val": {
+  "code": {
+   "n": 8771,
+   "nbytes": 26313,
+   "nll": 62016.70007324219,
+   "correct": 2488,
+   "raw": 2488,
+   "hard": 2488,
+   "bit": 99849.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 3.4002654827638326,
+   "top1": 0.283662068179227,
+   "eval_s": 0.021170999999981177,
+   "bit_accuracy": 0.7589328468817694,
+   "word_before": 0.283662068179227,
+   "word_after": 0.283662068179227
+  },
+  "prose": {
+   "n": 1735,
+   "nbytes": 4607,
+   "nll": 7016.660095214844,
+   "correct": 1030,
+   "raw": 1030,
+   "hard": 1030,
+   "bit": 22882.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 2.1972868945018313,
+   "top1": 0.5936599423631124,
+   "eval_s": 0.003940999999940686,
+   "bit_accuracy": 0.8792315081652258,
+   "word_before": 0.5936599423631124,
+   "word_after": 0.5936599423631124
+  },
+  "multilingual": {
+   "n": 907,
+   "nbytes": 2905,
+   "nll": 6534.6416015625,
+   "correct": 273,
+   "raw": 273,
+   "hard": 273,
+   "bit": 10041.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 3.2452650714495466,
+   "top1": 0.30099228224917307,
+   "eval_s": 0.0021854999999959546,
+   "bit_accuracy": 0.7380374862183021,
+   "word_before": 0.30099228224917307,
+   "word_after": 0.30099228224917307
+  },
+  "math": {
+   "n": 1254,
+   "nbytes": 2217,
+   "nll": 7379.749267578125,
+   "correct": 506,
+   "raw": 506,
+   "hard": 506,
+   "bit": 14945.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 4.802312887387877,
+   "top1": 0.40350877192982454,
+   "eval_s": 0.0027574999999160354,
+   "bit_accuracy": 0.7945241892610314,
+   "word_before": 0.40350877192982454,
+   "word_after": 0.40350877192982454
+  },
+  "random": {
+   "n": 7983,
+   "nbytes": 8188,
+   "nll": 63959.129150390625,
+   "correct": 30,
+   "raw": 30,
+   "hard": 30,
+   "bit": 85405.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 11.269359849150621,
+   "top1": 0.003757985719654265,
+   "eval_s": 0.019020500000010543,
+   "bit_accuracy": 0.7132239341934945,
+   "word_before": 0.003757985719654265,
+   "word_after": 0.003757985719654265
+  }
+ },
+ "device": "cuda",
+ "torch": "2.7.1+cu128",
+ "peak_allocated_bytes": 205297664,
+ "sampled_system_used_peak": 14482800640,
+ "process_peak_working_set": 1332539392,
+ "gpu_util_samples": [
+  19,
+  21,
+  32,
+  32,
+  32
+ ]
+}

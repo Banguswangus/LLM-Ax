@@ -1,0 +1,68 @@
+{
+ "mode": "ecc-conditional",
+ "seed": 913,
+ "steps": 120,
+ "batch": 256,
+ "params": 4853652,
+ "val": {
+  "code": {
+   "nll": 61142.788818359375,
+   "nbytes": 26313,
+   "correct": 2492,
+   "n": 8771,
+   "canonical_bits_per_byte": 3.3523504812970106
+  },
+  "prose": {
+   "nll": 8663.400817871094,
+   "nbytes": 4607,
+   "correct": 824,
+   "n": 1735,
+   "canonical_bits_per_byte": 2.7129683953062766
+  },
+  "multilingual": {
+   "nll": 6580.2342529296875,
+   "nbytes": 2905,
+   "correct": 215,
+   "n": 907,
+   "canonical_bits_per_byte": 3.2679075127674198
+  },
+  "math": {
+   "nll": 8025.3746337890625,
+   "nbytes": 2217,
+   "correct": 476,
+   "n": 1254,
+   "canonical_bits_per_byte": 5.222448437277204
+  },
+  "random": {
+   "nll": 62551.03503417969,
+   "nbytes": 8188,
+   "correct": 28,
+   "n": 7983,
+   "canonical_bits_per_byte": 11.021258921138598
+  }
+ },
+ "loss_curve": [
+  [
+   1,
+   10.88571310043335
+  ],
+  [
+   10,
+   7.277510762214661
+  ],
+  [
+   40,
+   6.285702586174011
+  ],
+  [
+   80,
+   6.364278197288513
+  ],
+  [
+   120,
+   6.354695558547974
+  ]
+ ],
+ "train_s": 1.0324436000000787,
+ "train_dense_flops_est": 121267814400
+}

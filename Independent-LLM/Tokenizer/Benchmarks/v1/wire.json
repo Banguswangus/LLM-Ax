@@ -1,0 +1,202 @@
+[
+ {
+  "domain": "code",
+  "vocab": 4096,
+  "wire_bytes": 16087,
+  "raw_bytes": 26327,
+  "encode_MB_s": 1.0163726841438585,
+  "decode_MB_s": 24.785351158476285,
+  "ratio": 1.6365388201653508,
+  "exact": true
+ },
+ {
+  "domain": "prose",
+  "vocab": 4096,
+  "wire_bytes": 2813,
+  "raw_bytes": 4615,
+  "encode_MB_s": 1.6383839818865285,
+  "decode_MB_s": 41.726943953122834,
+  "ratio": 1.640597227159616,
+  "exact": true
+ },
+ {
+  "domain": "multilingual",
+  "vocab": 4096,
+  "wire_bytes": 1552,
+  "raw_bytes": 2914,
+  "encode_MB_s": 0.8709426743889787,
+  "decode_MB_s": 44.35312020969022,
+  "ratio": 1.8775773195876289,
+  "exact": true
+ },
+ {
+  "domain": "math",
+  "vocab": 4096,
+  "wire_bytes": 2224,
+  "raw_bytes": 2226,
+  "encode_MB_s": 2.229790644112799,
+  "decode_MB_s": 20.017985612933764,
+  "ratio": 1.0008992805755397,
+  "exact": true
+ },
+ {
+  "domain": "random",
+  "vocab": 4096,
+  "wire_bytes": 12148,
+  "raw_bytes": 8192,
+  "encode_MB_s": 3.1328157864234534,
+  "decode_MB_s": 12.296607624068134,
+  "ratio": 0.6743496871913072,
+  "exact": true
+ },
+ {
+  "domain": "code",
+  "vocab": 8192,
+  "wire_bytes": 16106,
+  "raw_bytes": 26327,
+  "encode_MB_s": 0.9841574831427061,
+  "decode_MB_s": 26.916470705455666,
+  "ratio": 1.6346082205389296,
+  "exact": true
+ },
+ {
+  "domain": "prose",
+  "vocab": 8192,
+  "wire_bytes": 3010,
+  "raw_bytes": 4615,
+  "encode_MB_s": 1.7340497483494184,
+  "decode_MB_s": 44.936708829956075,
+  "ratio": 1.5332225913621262,
+  "exact": true
+ },
+ {
+  "domain": "multilingual",
+  "vocab": 8192,
+  "wire_bytes": 1616,
+  "raw_bytes": 2914,
+  "encode_MB_s": 0.8636889060029732,
+  "decode_MB_s": 43.951734492669715,
+  "ratio": 1.8032178217821782,
+  "exact": true
+ },
+ {
+  "domain": "math",
+  "vocab": 8192,
+  "wire_bytes": 2345,
+  "raw_bytes": 2226,
+  "encode_MB_s": 2.202433956551133,
+  "decode_MB_s": 27.312883409292287,
+  "ratio": 0.9492537313432836,
+  "exact": true
+ },
+ {
+  "domain": "random",
+  "vocab": 8192,
+  "wire_bytes": 13098,
+  "raw_bytes": 8192,
+  "encode_MB_s": 2.4914841848304103,
+  "decode_MB_s": 11.194315386112166,
+  "ratio": 0.6254389983203542,
+  "exact": true
+ },
+ {
+  "domain": "code",
+  "vocab": 16384,
+  "wire_bytes": 16135,
+  "raw_bytes": 26327,
+  "encode_MB_s": 0.9399680096017395,
+  "decode_MB_s": 23.537773802622212,
+  "ratio": 1.6316702819956617,
+  "exact": true
+ },
+ {
+  "domain": "prose",
+  "vocab": 16384,
+  "wire_bytes": 3111,
+  "raw_bytes": 4615,
+  "encode_MB_s": 1.7345059570929584,
+  "decode_MB_s": 36.685214632815004,
+  "ratio": 1.483445837351334,
+  "exact": true
+ },
+ {
+  "domain": "multilingual",
+  "vocab": 16384,
+  "wire_bytes": 1655,
+  "raw_bytes": 2914,
+  "encode_MB_s": 0.8455444970089246,
+  "decode_MB_s": 45.74568284891439,
+  "ratio": 1.760725075528701,
+  "exact": true
+ },
+ {
+  "domain": "math",
+  "vocab": 16384,
+  "wire_bytes": 2320,
+  "raw_bytes": 2226,
+  "encode_MB_s": 1.999820321424069,
+  "decode_MB_s": 25.266742314011015,
+  "ratio": 0.9594827586206897,
+  "exact": true
+ },
+ {
+  "domain": "random",
+  "vocab": 16384,
+  "wire_bytes": 14043,
+  "raw_bytes": 8192,
+  "encode_MB_s": 2.2499931336050163,
+  "decode_MB_s": 11.97835940904745,
+  "ratio": 0.5833511357971943,
+  "exact": true
+ },
+ {
+  "domain": "code",
+  "vocab": 32768,
+  "wire_bytes": 16462,
+  "raw_bytes": 26327,
+  "encode_MB_s": 0.9652039697799523,
+  "decode_MB_s": 27.208557255986236,
+  "ratio": 1.5992588992831978,
+  "exact": true
+ },
+ {
+  "domain": "prose",
+  "vocab": 32768,
+  "wire_bytes": 3269,
+  "raw_bytes": 4615,
+  "encode_MB_s": 1.7408525084779125,
+  "decode_MB_s": 45.60276679060387,
+  "ratio": 1.4117467115325788,
+  "exact": true
+ },
+ {
+  "domain": "multilingual",
+  "vocab": 32768,
+  "wire_bytes": 1717,
+  "raw_bytes": 2914,
+  "encode_MB_s": 0.8373803844933044,
+  "decode_MB_s": 45.389408101758455,
+  "ratio": 1.697146185206756,
+  "exact": true
+ },
+ {
+  "domain": "math",
+  "vocab": 32768,
+  "wire_bytes": 2367,
+  "raw_bytes": 2226,
+  "encode_MB_s": 2.0770738079466833,
+  "decode_MB_s": 18.503740658374756,
+  "ratio": 0.9404309252217997,
+  "exact": true
+ },
+ {
+  "domain": "random",
+  "vocab": 32768,
+  "wire_bytes": 14984,
+  "raw_bytes": 8192,
+  "encode_MB_s": 1.8867316151482754,
+  "decode_MB_s": 9.496869926818336,
+  "ratio": 0.5467164975974372,
+  "exact": true
+ }
+]

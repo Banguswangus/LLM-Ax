@@ -1,0 +1,30 @@
+[
+ {
+  "flip_probability": 0,
+  "word_before": 1.0,
+  "word_after": 1.0,
+  "flagged": 0.0,
+  "predicted_success": 1
+ },
+ {
+  "flip_probability": 0.01,
+  "word_before": 0.8148,
+  "word_after": 0.98295,
+  "flagged": 0.00505,
+  "predicted_success": 0.9831406623643482
+ },
+ {
+  "flip_probability": 0.05,
+  "word_before": 0.36225,
+  "word_after": 0.73535,
+  "flagged": 0.0839,
+  "predicted_success": 0.7358395249438492
+ },
+ {
+  "flip_probability": 0.1,
+  "word_before": 0.12195,
+  "word_after": 0.39525,
+  "flagged": 0.19305,
+  "predicted_success": 0.3917469981251679
+ }
+]

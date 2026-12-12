@@ -1,0 +1,252 @@
+{
+ "code-bytes": {
+  "distinct": 1947,
+  "occupied": 1529,
+  "colliding_excess": 418,
+  "jaccard_insert": 0.9994866529774127,
+  "hash_ns": 886.9320957498778,
+  "lookup_ns": 26.40449438202247,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "code-bpe": {
+  "distinct": 1239,
+  "occupied": 1048,
+  "colliding_excess": 191,
+  "jaccard_insert": 0.9991935483870967,
+  "hash_ns": 898.9333333333333,
+  "lookup_ns": 26.0,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "code-12-bit": {
+  "distinct": 2290,
+  "occupied": 1697,
+  "colliding_excess": 593,
+  "jaccard_insert": 0.08612895550797049,
+  "hash_ns": 926.8230120923415,
+  "lookup_ns": 25.76035177720777,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "code-vq": {
+  "distinct": 969,
+  "occupied": 884,
+  "colliding_excess": 85,
+  "jaccard_insert": 0.025857519788918207,
+  "hash_ns": 903.4246575342465,
+  "lookup_ns": 25.92954990215264,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "code-entropy": {
+  "distinct": 558,
+  "occupied": 525,
+  "colliding_excess": 33,
+  "jaccard_insert": 0.9893048128342246,
+  "hash_ns": 774.430823117338,
+  "lookup_ns": 26.970227670753065,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "prose-bytes": {
+  "distinct": 491,
+  "occupied": 461,
+  "colliding_excess": 30,
+  "jaccard_insert": 0.9979674796747967,
+  "hash_ns": 899.5603321934539,
+  "lookup_ns": 26.55105031753786,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "prose-bpe": {
+  "distinct": 540,
+  "occupied": 503,
+  "colliding_excess": 37,
+  "jaccard_insert": 0.9981515711645101,
+  "hash_ns": 890.1618122977346,
+  "lookup_ns": 26.40776699029126,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "prose-12-bit": {
+  "distinct": 755,
+  "occupied": 689,
+  "colliding_excess": 66,
+  "jaccard_insert": 0.23270951993490643,
+  "hash_ns": 972.8838402345182,
+  "lookup_ns": 25.833638695492855,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "prose-vq": {
+  "distinct": 135,
+  "occupied": 130,
+  "colliding_excess": 5,
+  "jaccard_insert": 0.896551724137931,
+  "hash_ns": 920.8414872798435,
+  "lookup_ns": 26.614481409001957,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "prose-entropy": {
+  "distinct": 478,
+  "occupied": 459,
+  "colliding_excess": 19,
+  "jaccard_insert": 0.9958246346555324,
+  "hash_ns": 859.2465753424658,
+  "lookup_ns": 31.84931506849315,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "multilingual-bytes": {
+  "distinct": 627,
+  "occupied": 579,
+  "colliding_excess": 48,
+  "jaccard_insert": 0.9984076433121019,
+  "hash_ns": 911.5041208791209,
+  "lookup_ns": 25.99587912087912,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "multilingual-bpe": {
+  "distinct": 627,
+  "occupied": 578,
+  "colliding_excess": 49,
+  "jaccard_insert": 0.9984076433121019,
+  "hash_ns": 882.5082508250825,
+  "lookup_ns": 27.172717271727173,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "multilingual-12-bit": {
+  "distinct": 912,
+  "occupied": 821,
+  "colliding_excess": 91,
+  "jaccard_insert": 0.1898238747553816,
+  "hash_ns": 919.0108191653786,
+  "lookup_ns": 25.553838227717673,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "multilingual-vq": {
+  "distinct": 175,
+  "occupied": 171,
+  "colliding_excess": 4,
+  "jaccard_insert": 0.7303921568627451,
+  "hash_ns": 897.2489683631362,
+  "lookup_ns": 25.584594222833562,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "multilingual-entropy": {
+  "distinct": 473,
+  "occupied": 448,
+  "colliding_excess": 25,
+  "jaccard_insert": 0.9957805907172996,
+  "hash_ns": 746.4435146443515,
+  "lookup_ns": 26.359832635983263,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "math-bytes": {
+  "distinct": 573,
+  "occupied": 532,
+  "colliding_excess": 41,
+  "jaccard_insert": 0.9982578397212544,
+  "hash_ns": 982.6888489208633,
+  "lookup_ns": 28.057553956834532,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "math-bpe": {
+  "distinct": 753,
+  "occupied": 698,
+  "colliding_excess": 55,
+  "jaccard_insert": 0.9986737400530504,
+  "hash_ns": 942.4363057324841,
+  "lookup_ns": 26.99044585987261,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "math-12-bit": {
+  "distinct": 887,
+  "occupied": 781,
+  "colliding_excess": 106,
+  "jaccard_insert": 0.13558243157224698,
+  "hash_ns": 930.7692307692307,
+  "lookup_ns": 25.641025641025642,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "math-vq": {
+  "distinct": 110,
+  "occupied": 110,
+  "colliding_excess": 0,
+  "jaccard_insert": 0.6617647058823529,
+  "hash_ns": 989.009009009009,
+  "lookup_ns": 38.37837837837838,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "math-entropy": {
+  "distinct": 575,
+  "occupied": 534,
+  "colliding_excess": 41,
+  "jaccard_insert": 0.9879101899827288,
+  "hash_ns": 747.2508591065292,
+  "lookup_ns": 26.97594501718213,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "random-bytes": {
+  "distinct": 4094,
+  "occupied": 2611,
+  "colliding_excess": 1483,
+  "jaccard_insert": 0.9997557997557998,
+  "hash_ns": 952.1739130434783,
+  "lookup_ns": 26.697606253053248,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "random-bpe": {
+  "distinct": 3994,
+  "occupied": 2559,
+  "colliding_excess": 1435,
+  "jaccard_insert": 0.9997496871088861,
+  "hash_ns": 1034.2764146219329,
+  "lookup_ns": 28.69303955933901,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "random-12-bit": {
+  "distinct": 2729,
+  "occupied": 2016,
+  "colliding_excess": 713,
+  "jaccard_insert": 0.0,
+  "hash_ns": 1250.9710516672774,
+  "lookup_ns": 27.006229388054233,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "random-vq": {
+  "distinct": 951,
+  "occupied": 851,
+  "colliding_excess": 100,
+  "jaccard_insert": 0.06599552572706935,
+  "hash_ns": 963.1115459882583,
+  "lookup_ns": 26.810176125244617,
+  "table_bytes": 4096,
+  "checksum": 0
+ },
+ "random-entropy": {
+  "distinct": 1632,
+  "occupied": 1354,
+  "colliding_excess": 278,
+  "jaccard_insert": 0.9987752602571953,
+  "hash_ns": 784.2524509803922,
+  "lookup_ns": 28.55392156862745,
+  "table_bytes": 4096,
+  "checksum": 0
+ }
+}

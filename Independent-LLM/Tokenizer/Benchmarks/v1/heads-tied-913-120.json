@@ -1,0 +1,139 @@
+{
+ "mode": "tied",
+ "seed": 913,
+ "steps": 120,
+ "batch": 256,
+ "params": 4851072,
+ "train_s": 6.214057300000036,
+ "loss_curve": [
+  [
+   1,
+   10.249466896057129
+  ],
+  [
+   10,
+   8.286792755126953
+  ],
+  [
+   40,
+   5.515190124511719
+  ],
+  [
+   80,
+   5.147904872894287
+  ],
+  [
+   120,
+   5.285930633544922
+  ]
+ ],
+ "train_dense_flops_est": 893890068480,
+ "infer_dense_flops_per_token_est": 9699328,
+ "hard_decode_pipeline_ms_median": 0.1834,
+ "val": {
+  "code": {
+   "n": 8771,
+   "nbytes": 26313,
+   "nll": 53963.700775146484,
+   "correct": 2751,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 2.958733838647047,
+   "top1": 0.3136472466081405,
+   "eval_s": 0.6891401000000315
+  },
+  "prose": {
+   "n": 1735,
+   "nbytes": 4607,
+   "nll": 7488.464172363281,
+   "correct": 762,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 2.345033671661207,
+   "top1": 0.439193083573487,
+   "eval_s": 0.0025935999999546766
+  },
+  "multilingual": {
+   "n": 907,
+   "nbytes": 2905,
+   "nll": 6120.9466552734375,
+   "correct": 253,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 3.0398139019307666,
+   "top1": 0.278941565600882,
+   "eval_s": 0.00150460000008934
+  },
+  "math": {
+   "n": 1254,
+   "nbytes": 2217,
+   "nll": 7133.180419921875,
+   "correct": 514,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 4.641860179335834,
+   "top1": 0.4098883572567783,
+   "eval_s": 0.0019197999999960302
+  },
+  "random": {
+   "n": 7983,
+   "nbytes": 8188,
+   "nll": 86271.95883178711,
+   "correct": 38,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 15.200797163458242,
+   "top1": 0.004760115244895403,
+   "eval_s": 0.01066800000000967
+  }
+ },
+ "device": "cuda",
+ "torch": "2.7.1+cu128",
+ "peak_allocated_bytes": 255847424,
+ "sampled_system_used_peak": 14209118208,
+ "process_peak_working_set": 1239601152,
+ "gpu_util_samples": [
+  2,
+  2,
+  2,
+  7,
+  2,
+  2,
+  2,
+  2,
+  6,
+  6,
+  4,
+  3,
+  3,
+  1,
+  2,
+  2,
+  3,
+  3,
+  2,
+  2,
+  4,
+  4,
+  1,
+  1,
+  2,
+  2,
+  2,
+  1,
+  2,
+  1,
+  1,
+  2
+ ]
+}

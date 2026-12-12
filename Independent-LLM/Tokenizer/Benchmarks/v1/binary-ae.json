@@ -1,0 +1,58 @@
+{
+ "curve": [
+  [
+   1,
+   0.6939887404441833
+  ],
+  [
+   50,
+   0.4577001929283142
+  ],
+  [
+   100,
+   0.3950728178024292
+  ],
+  [
+   200,
+   0.34331583976745605
+  ],
+  [
+   400,
+   0.2986564338207245
+  ]
+ ],
+ "domains": {
+  "code": {
+   "byte_accuracy": 0.2952862080753599,
+   "patch_exact": 0.06760863214731216,
+   "active_codes": 253,
+   "exact": false
+  },
+  "prose": {
+   "byte_accuracy": 0.28017334777898156,
+   "patch_exact": 0.0,
+   "active_codes": 128,
+   "exact": false
+  },
+  "multilingual": {
+   "byte_accuracy": 0.07000686341798215,
+   "patch_exact": 0.0,
+   "active_codes": 78,
+   "exact": false
+  },
+  "math": {
+   "byte_accuracy": 0.17834681042228212,
+   "patch_exact": 0.0,
+   "active_codes": 89,
+   "exact": false
+  },
+  "random": {
+   "byte_accuracy": 0.01220703125,
+   "patch_exact": 0.0,
+   "active_codes": 84,
+   "exact": false
+  }
+ },
+ "seed": 118,
+ "params": 7912
+}

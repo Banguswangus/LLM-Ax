@@ -1,0 +1,108 @@
+{
+ "mode": "tied",
+ "seed": 914,
+ "steps": 120,
+ "batch": 256,
+ "params": 4851072,
+ "train_s": 0.11989779999998973,
+ "loss_curve": [
+  [
+   1,
+   10.210112571716309
+  ],
+  [
+   10,
+   7.856596946716309
+  ],
+  [
+   40,
+   5.670527458190918
+  ],
+  [
+   80,
+   5.6059746742248535
+  ],
+  [
+   120,
+   5.315563678741455
+  ]
+ ],
+ "train_dense_flops_est": 893890068480,
+ "infer_dense_flops_per_token_est": 9699328,
+ "hard_decode_pipeline_ms_median": 0.1634,
+ "val": {
+  "code": {
+   "n": 8771,
+   "nbytes": 26313,
+   "nll": 54550.12600708008,
+   "correct": 2738,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 2.990886492238912,
+   "top1": 0.31216508949948696,
+   "eval_s": 0.015198700000041754
+  },
+  "prose": {
+   "n": 1735,
+   "nbytes": 4607,
+   "nll": 7369.697204589844,
+   "correct": 802,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 2.3078414608020457,
+   "top1": 0.4622478386167147,
+   "eval_s": 0.00229649999994308
+  },
+  "multilingual": {
+   "n": 907,
+   "nbytes": 2905,
+   "nll": 6194.1224365234375,
+   "correct": 252,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 3.0761548095805256,
+   "top1": 0.27783902976846747,
+   "eval_s": 0.001282100000025821
+  },
+  "math": {
+   "n": 1254,
+   "nbytes": 2217,
+   "nll": 7107.658203125,
+   "correct": 505,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 4.625251800623454,
+   "top1": 0.40271132376395535,
+   "eval_s": 0.0016527999999880194
+  },
+  "random": {
+   "n": 7983,
+   "nbytes": 8188,
+   "nll": 85757.03787231445,
+   "correct": 37,
+   "raw": 0,
+   "hard": 0,
+   "bit": 0.0,
+   "invalid": 0,
+   "canonical_bits_per_byte": 15.110070012178198,
+   "top1": 0.004634849054240261,
+   "eval_s": 0.010515699999928074
+  }
+ },
+ "device": "cuda",
+ "torch": "2.7.1+cu128",
+ "peak_allocated_bytes": 255847424,
+ "sampled_system_used_peak": 14322774016,
+ "process_peak_working_set": 1332539392,
+ "gpu_util_samples": [
+  35
+ ]
+}

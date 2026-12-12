@@ -1,0 +1,1 @@
+The conditional entropy estimator and its causal segmentation rule are in [patch.py](../Entropy_Patching/patch.py). See [the specification](../../Mathematical_Specification.md) for the probability estimator, entropy examples, reconstruction limits and coding-score definitions.
