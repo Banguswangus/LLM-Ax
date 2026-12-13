@@ -45,17 +45,30 @@ def download(item):
 def clean(text):
     return " ".join(unicodedata.normalize("NFC",text).replace("\xad","").split())
 
-def acquire():
+def acquire(*, pinned=None, origins=None):
+    if pinned is not None:
+        def local(item):
+            name, _ = item
+            if Path(name).name != name:
+                raise ValueError(name)
+            raw = (CACHE/name).read_bytes()
+            if sha(raw) != pinned[name]["sha256"]:
+                raise ValueError("Source checksum mismatch: "+name)
+            return raw
+        return parse_sources({k:v["url"] for k,v in pinned.items()}, local, origins)
     CACHE.mkdir(parents=True,exist_ok=True)
     index = download(("aim.html",AIM)).decode("utf8")
     pages = sorted(set(re.findall(r"chap[1-8]_section_\d+\.html",index)))
     assert len(pages)>=30
     urls = {f"cfr{i}.xml":f"{CFR}{i}.xml" for i in (1,2,3)}
     urls.update({page:AIM+page for page in pages})
+    return parse_sources(urls, download, origins)
+
+def parse_sources(urls, reader, origins):
     docs = defaultdict(list)
     sources = {}
     with ThreadPoolExecutor(max_workers=4) as workers:
-        for name,raw in zip(urls,workers.map(download,urls.items())):
+        for name,raw in zip(urls,workers.map(reader,urls.items())):
             sources[name] = dict(url=urls[name],sha256=sha(raw))
             if name.endswith(".xml"):
                 for sec in ET.fromstring(raw).iter("SECTION"):
@@ -65,8 +78,12 @@ def acquire():
                         continue
                     lines = [clean("".join(p.itertext())) for p in sec.findall("P")]
                     if lines:
+                        if origins is not None:
+                            origins["part-"+match[1]].add(name)
                         docs["part-"+match[1]].extend([clean(number+" "+sec.findtext("SUBJECT","")),*lines])
             else:
+                if origins is not None:
+                    origins[name[:-5]].add(name)
                 soup = BeautifulSoup(raw,"html.parser")
                 body = soup.select_one("main .conbody")
                 if body is None:
@@ -79,10 +96,7 @@ def acquire():
                     docs[name[:-5]].append(clean(p.get_text(" ",strip=True)))
     return docs,sources
 
-def main():
-    if (OUT/"best.pt").exists():
-        raise FileExistsError("Set AX_TRANSFORMER_OUT to a new directory to preserve the trained run")
-    docs,sources = acquire()
+def prepare(docs, counts):
     splits = {s:{} for s in ("train","validation","test")}
     seen = set()
     dropped = 0
@@ -93,9 +107,11 @@ def main():
             keep = []
             for line in lines:
                 if len(line)<12 or not any(c.isalpha() for c in line):
+                    counts["short_or_nonalpha"] += 1
                     continue
                 key = line.casefold()
                 if key in seen:
+                    counts["duplicate"] += 1
                     dropped += 1
                     continue
                 seen.add(key)
@@ -103,7 +119,16 @@ def main():
             raw = ("\n".join(keep)+"\n").encode()
             if len(raw)>=512:
                 group[name] = raw
+            else:
+                counts["small_documents"] += 1
     assert all(name in splits[s] for name,s in SPLIT.items())
+    return splits,dropped
+
+def main():
+    if (OUT/"best.pt").exists():
+        raise FileExistsError("Set AX_TRANSFORMER_OUT to a new directory to preserve the trained run")
+    docs,sources = acquire()
+    splits,dropped = prepare(docs, defaultdict(int))
     print({s:(len(g),sum(map(len,g.values()))) for s,g in splits.items()},flush=True)
     merges = train(splits["train"].values(),4096)
     codec = Codec(merges)
