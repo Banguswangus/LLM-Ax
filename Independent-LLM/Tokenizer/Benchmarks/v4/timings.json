@@ -1,0 +1,102 @@
+{
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.7.1+cu128",
+  "fresh_sha256": {
+    "English-EWT": "90c47527a7b1b2aef47a259d438a3a9b172e577c6eb5c6bfabbc5ddd65a6190b",
+    "Spanish-AnCora": "23a95d82ae67882d8596ffa17a5455d34fbbb39dcd5d58d8643d166843d18649",
+    "Chinese-GSD": "db447ef9552a2783356fe2e6c55e4121a1fd02c4b677d94e05ececc4b17cfd4a",
+    "Arabic-PADT": "3da5437b8b3b21cd65436c26c13108144680a9802ef7f874718c145d640cf6e2"
+  },
+  "byte": {
+    "build_s": 0.6323983999973279,
+    "contexts": 1102294,
+    "edges": 1461169,
+    "array_bytes": 39201506,
+    "hash_capacity": 2097152,
+    "max_probes": 51,
+    "domains": {
+      "English-EWT": {
+        "cpu_ms": 105.6266500017955,
+        "resident_ms": 0.16850000065460335,
+        "with_features_ms": 0.194500000361586,
+        "host_to_features_ms": 0.25740000091900583,
+        "max_error": 1.7881393432617188e-07,
+        "positions": 16384,
+        "python_ms": 147.2912000008364,
+        "python_error": 1.7881393432617188e-07
+      },
+      "Spanish-AnCora": {
+        "cpu_ms": 105.19620000013674,
+        "resident_ms": 0.12680000145337544,
+        "with_features_ms": 0.18784999883791897,
+        "host_to_features_ms": 0.23585000053572003,
+        "max_error": 1.7881393432617188e-07,
+        "positions": 16384,
+        "python_ms": 149.7577000009187,
+        "python_error": 1.7881393432617188e-07
+      },
+      "Chinese-GSD": {
+        "cpu_ms": 89.4207000019378,
+        "resident_ms": 0.11939999967580661,
+        "with_features_ms": 0.28840000049967784,
+        "host_to_features_ms": 0.3129500000795815,
+        "max_error": 1.1920928955078125e-07,
+        "positions": 16384,
+        "python_ms": 154.0080000013404,
+        "python_error": 1.7881393432617188e-07
+      },
+      "Arabic-PADT": {
+        "cpu_ms": 101.4107499995589,
+        "resident_ms": 0.1359999987471383,
+        "with_features_ms": 0.25349999850732274,
+        "host_to_features_ms": 0.323950000165496,
+        "max_error": 1.1920928955078125e-07,
+        "positions": 16384,
+        "python_ms": 93.12500000123691,
+        "python_error": 1.7881393432617188e-07
+      }
+    }
+  },
+  "bpe": {
+    "build_s": 0.2770507999994152,
+    "contexts": 930352,
+    "edges": 1124842,
+    "array_bytes": 33744704,
+    "hash_capacity": 2097152,
+    "max_probes": 40,
+    "domains": {
+      "English-EWT": {
+        "cpu_ms": 1044.9544999992213,
+        "resident_ms": 4.318599998441641,
+        "with_features_ms": 39.102400000047055,
+        "host_to_features_ms": 0.9325499995611608,
+        "max_error": 1.1920928955078125e-07,
+        "positions": 8687
+      },
+      "Spanish-AnCora": {
+        "cpu_ms": 1010.6341499995324,
+        "resident_ms": 1.9102999995084247,
+        "with_features_ms": 14.237849998607999,
+        "host_to_features_ms": 11.575200000152108,
+        "max_error": 1.1920928955078125e-07,
+        "positions": 8211
+      },
+      "Chinese-GSD": {
+        "cpu_ms": 597.8834000015922,
+        "resident_ms": 1.507199998741271,
+        "with_features_ms": 11.069649999626563,
+        "host_to_features_ms": 9.814549997827271,
+        "max_error": 1.1920928955078125e-07,
+        "positions": 6191
+      },
+      "Arabic-PADT": {
+        "cpu_ms": 669.2636999996466,
+        "resident_ms": 0.18900000213761814,
+        "with_features_ms": 1.0333499994885642,
+        "host_to_features_ms": 1.2609999994310783,
+        "max_error": 1.1920928955078125e-07,
+        "positions": 6036
+      }
+    }
+  }
+}

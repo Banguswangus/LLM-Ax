@@ -1,0 +1,274 @@
+{
+  "byte-English-EWT-64": {
+    "mode": "byte",
+    "domain": "English-EWT",
+    "bytes": 64,
+    "lookup": {
+      "median": 0.0565,
+      "p90": 0.0579
+    },
+    "features": {
+      "median": 0.1462,
+      "p90": 0.1702
+    },
+    "transfer_features": {
+      "median": 0.1961,
+      "p90": 0.3121
+    }
+  },
+  "byte-English-EWT-16384": {
+    "mode": "byte",
+    "domain": "English-EWT",
+    "bytes": 16384,
+    "lookup": {
+      "median": 0.1189,
+      "p90": 0.1209
+    },
+    "features": {
+      "median": 0.1872,
+      "p90": 0.2876
+    },
+    "transfer_features": {
+      "median": 0.2321,
+      "p90": 0.3158
+    }
+  },
+  "byte-Spanish-AnCora-64": {
+    "mode": "byte",
+    "domain": "Spanish-AnCora",
+    "bytes": 64,
+    "lookup": {
+      "median": 0.0316,
+      "p90": 0.0324
+    },
+    "features": {
+      "median": 0.1587,
+      "p90": 0.2265
+    },
+    "transfer_features": {
+      "median": 0.1971,
+      "p90": 0.2408
+    }
+  },
+  "byte-Spanish-AnCora-16384": {
+    "mode": "byte",
+    "domain": "Spanish-AnCora",
+    "bytes": 16384,
+    "lookup": {
+      "median": 0.1232,
+      "p90": 0.1319
+    },
+    "features": {
+      "median": 0.1868,
+      "p90": 0.1891
+    },
+    "transfer_features": {
+      "median": 0.2406,
+      "p90": 0.3905
+    }
+  },
+  "byte-Chinese-GSD-64": {
+    "mode": "byte",
+    "domain": "Chinese-GSD",
+    "bytes": 64,
+    "lookup": {
+      "median": 0.036,
+      "p90": 0.0381
+    },
+    "features": {
+      "median": 0.1317,
+      "p90": 0.1603
+    },
+    "transfer_features": {
+      "median": 0.1778,
+      "p90": 0.2009
+    }
+  },
+  "byte-Chinese-GSD-16384": {
+    "mode": "byte",
+    "domain": "Chinese-GSD",
+    "bytes": 16384,
+    "lookup": {
+      "median": 0.1115,
+      "p90": 0.1276
+    },
+    "features": {
+      "median": 0.1777,
+      "p90": 0.1934
+    },
+    "transfer_features": {
+      "median": 0.2236,
+      "p90": 0.2365
+    }
+  },
+  "byte-Arabic-PADT-64": {
+    "mode": "byte",
+    "domain": "Arabic-PADT",
+    "bytes": 64,
+    "lookup": {
+      "median": 0.0343,
+      "p90": 0.0516
+    },
+    "features": {
+      "median": 0.1395,
+      "p90": 0.1607
+    },
+    "transfer_features": {
+      "median": 0.1778,
+      "p90": 0.2252
+    }
+  },
+  "byte-Arabic-PADT-16384": {
+    "mode": "byte",
+    "domain": "Arabic-PADT",
+    "bytes": 16384,
+    "lookup": {
+      "median": 0.131,
+      "p90": 0.1781
+    },
+    "features": {
+      "median": 0.1943,
+      "p90": 0.3063
+    },
+    "transfer_features": {
+      "median": 0.2322,
+      "p90": 0.2424
+    }
+  },
+  "bpe-English-EWT-64": {
+    "mode": "bpe",
+    "domain": "English-EWT",
+    "bytes": 64,
+    "lookup": {
+      "median": 0.0314,
+      "p90": 0.0316
+    },
+    "features": {
+      "median": 0.1492,
+      "p90": 0.2087
+    },
+    "transfer_features": {
+      "median": 0.2009,
+      "p90": 0.326
+    }
+  },
+  "bpe-English-EWT-16384": {
+    "mode": "bpe",
+    "domain": "English-EWT",
+    "bytes": 16384,
+    "lookup": {
+      "median": 0.169,
+      "p90": 0.2348
+    },
+    "features": {
+      "median": 0.8193,
+      "p90": 1.2048
+    },
+    "transfer_features": {
+      "median": 0.8451,
+      "p90": 1.155
+    }
+  },
+  "bpe-Spanish-AnCora-64": {
+    "mode": "bpe",
+    "domain": "Spanish-AnCora",
+    "bytes": 64,
+    "lookup": {
+      "median": 0.0339,
+      "p90": 0.0358
+    },
+    "features": {
+      "median": 0.151,
+      "p90": 0.1805
+    },
+    "transfer_features": {
+      "median": 0.1882,
+      "p90": 0.2333
+    }
+  },
+  "bpe-Spanish-AnCora-16384": {
+    "mode": "bpe",
+    "domain": "Spanish-AnCora",
+    "bytes": 16384,
+    "lookup": {
+      "median": 0.1368,
+      "p90": 0.1441
+    },
+    "features": {
+      "median": 0.7989,
+      "p90": 0.9661
+    },
+    "transfer_features": {
+      "median": 0.817,
+      "p90": 1.1859
+    }
+  },
+  "bpe-Chinese-GSD-64": {
+    "mode": "bpe",
+    "domain": "Chinese-GSD",
+    "bytes": 64,
+    "lookup": {
+      "median": 0.0275,
+      "p90": 0.0283
+    },
+    "features": {
+      "median": 0.1394,
+      "p90": 0.1521
+    },
+    "transfer_features": {
+      "median": 0.1768,
+      "p90": 0.2049
+    }
+  },
+  "bpe-Chinese-GSD-16384": {
+    "mode": "bpe",
+    "domain": "Chinese-GSD",
+    "bytes": 16384,
+    "lookup": {
+      "median": 0.0977,
+      "p90": 0.0982
+    },
+    "features": {
+      "median": 0.5973,
+      "p90": 0.6768
+    },
+    "transfer_features": {
+      "median": 0.5958,
+      "p90": 0.6066
+    }
+  },
+  "bpe-Arabic-PADT-64": {
+    "mode": "bpe",
+    "domain": "Arabic-PADT",
+    "bytes": 64,
+    "lookup": {
+      "median": 0.0294,
+      "p90": 0.0323
+    },
+    "features": {
+      "median": 0.1428,
+      "p90": 0.1523
+    },
+    "transfer_features": {
+      "median": 0.1983,
+      "p90": 0.2701
+    }
+  },
+  "bpe-Arabic-PADT-16384": {
+    "mode": "bpe",
+    "domain": "Arabic-PADT",
+    "bytes": 16384,
+    "lookup": {
+      "median": 0.0952,
+      "p90": 0.0973
+    },
+    "features": {
+      "median": 0.5511,
+      "p90": 0.588
+    },
+    "transfer_features": {
+      "median": 0.5887,
+      "p90": 0.8069
+    }
+  }
+}

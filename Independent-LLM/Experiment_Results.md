@@ -1,5 +1,7 @@
 # Tokenizer experiments · v1
 
+[V4 GPU memory and matched BPE](Fast_Memory.md) measures compact lookup, whole-patch neural bypass and retrieval parity on a new multilingual slice.
+
 [LLM Ax A+C playback · v3](AC_Playback.md) compares wider byte context, standalone memory, learned mixing and actual neural bypass with tied BPE.
 
 The [v2 follow-up](Patch_Boundaries.md) controls the patch count exactly and repeats the study across four languages and three seeds.
