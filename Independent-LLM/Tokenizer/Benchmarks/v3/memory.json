@@ -1,0 +1,146 @@
+{
+  "build_seconds": 1.9846660000002885,
+  "contexts": 1102294,
+  "rss_delta": 356220928,
+  "max_context": 8,
+  "calibration_hashes": {
+    "English-EWT": "75b870ece6a88804e706f017ac23902335a0c4218c12920dbf748d9097524fee",
+    "Spanish-AnCora": "0e99dc2382165bf2932d8f138c425ac3d1992630c7e50d48f09525fd05cae5e1",
+    "Chinese-GSD": "27973ff2eb2aa8c5bf4f09f27a5e131fde2a96c671dc9724ba0de12f2ee6e43c",
+    "Arabic-PADT": "f3d104591249f0df387f0db5de3b55e3e8d94ef2b86eb332530aa9ad56486d87"
+  },
+  "languages": {
+    "English-EWT": {
+      "bpb": 3.3982231616973877,
+      "top1": 0.48443603515625,
+      "lookup_seconds": 0.15699619999941206,
+      "mean_context": 5.43804931640625,
+      "thresholds": [
+        {
+          "bits": 0.25,
+          "coverage": 0.2041015625,
+          "accuracy": 0.9069976076555024
+        },
+        {
+          "bits": 0.5,
+          "coverage": 0.2718505859375,
+          "accuracy": 0.8634934889986529
+        },
+        {
+          "bits": 1,
+          "coverage": 0.40771484375,
+          "accuracy": 0.7751497005988024
+        },
+        {
+          "bits": 2,
+          "coverage": 0.6781005859375,
+          "accuracy": 0.624932493249325
+        },
+        {
+          "bits": 3,
+          "coverage": 0.85760498046875,
+          "accuracy": 0.541384954807487
+        }
+      ]
+    },
+    "Spanish-AnCora": {
+      "bpb": 3.2160122394561768,
+      "top1": 0.48486328125,
+      "lookup_seconds": 0.17031880000286037,
+      "mean_context": 5.6536865234375,
+      "thresholds": [
+        {
+          "bits": 0.25,
+          "coverage": 0.2091064453125,
+          "accuracy": 0.8963806187974314
+        },
+        {
+          "bits": 0.5,
+          "coverage": 0.27777099609375,
+          "accuracy": 0.8529993408042189
+        },
+        {
+          "bits": 1,
+          "coverage": 0.42047119140625,
+          "accuracy": 0.7603425751197561
+        },
+        {
+          "bits": 2,
+          "coverage": 0.70361328125,
+          "accuracy": 0.6080846634281749
+        },
+        {
+          "bits": 3,
+          "coverage": 0.880126953125,
+          "accuracy": 0.5315533980582524
+        }
+      ]
+    },
+    "Chinese-GSD": {
+      "bpb": 3.6399078369140625,
+      "top1": 0.41827392578125,
+      "lookup_seconds": 0.16813840000031632,
+      "mean_context": 4.599853515625,
+      "thresholds": [
+        {
+          "bits": 0.25,
+          "coverage": 0.1627197265625,
+          "accuracy": 0.9306076519129782
+        },
+        {
+          "bits": 0.5,
+          "coverage": 0.2066650390625,
+          "accuracy": 0.8715298287064382
+        },
+        {
+          "bits": 1,
+          "coverage": 0.303955078125,
+          "accuracy": 0.75
+        },
+        {
+          "bits": 2,
+          "coverage": 0.548095703125,
+          "accuracy": 0.5824053452115813
+        },
+        {
+          "bits": 3,
+          "coverage": 0.8297119140625,
+          "accuracy": 0.4730027953508901
+        }
+      ]
+    },
+    "Arabic-PADT": {
+      "bpb": 2.2429893016815186,
+      "top1": 0.58551025390625,
+      "lookup_seconds": 0.11121839999759686,
+      "mean_context": 6.7366943359375,
+      "thresholds": [
+        {
+          "bits": 0.25,
+          "coverage": 0.1959228515625,
+          "accuracy": 0.8573208722741433
+        },
+        {
+          "bits": 0.5,
+          "coverage": 0.28826904296875,
+          "accuracy": 0.8155833156891806
+        },
+        {
+          "bits": 1,
+          "coverage": 0.54888916015625,
+          "accuracy": 0.7253419326142555
+        },
+        {
+          "bits": 2,
+          "coverage": 0.82586669921875,
+          "accuracy": 0.6457763653831942
+        },
+        {
+          "bits": 3,
+          "coverage": 0.93670654296875,
+          "accuracy": 0.6111943702352252
+        }
+      ]
+    }
+  }
+}
