@@ -1,5 +1,7 @@
 # Tokenizer experiments · v1
 
+[LLM Ax-10M aviation pilot](Transformer/README.md) records the first randomly initialized causal transformer, held-out documents and retrieval comparison.
+
 [V4 GPU memory and matched BPE](Fast_Memory.md) measures compact lookup, whole-patch neural bypass and retrieval parity on a new multilingual slice.
 
 [LLM Ax A+C playback · v3](AC_Playback.md) compares wider byte context, standalone memory, learned mixing and actual neural bypass with tied BPE.

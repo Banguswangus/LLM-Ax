@@ -1,0 +1,549 @@
+{
+ "sources": {
+  "cfr1.xml": {
+   "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-14/CFR-2025-title14-vol1.xml",
+   "sha256": "ac4bbd4ebd98dc40a9b3f53997891c8c77ed291cb871d1e49a9af12bacafd562"
+  },
+  "cfr2.xml": {
+   "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-14/CFR-2025-title14-vol2.xml",
+   "sha256": "9c25791c7cdbdab8cd84dd25ec22f38dd2484b1742dcca904daa5f6795a8827a"
+  },
+  "cfr3.xml": {
+   "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-14/CFR-2025-title14-vol3.xml",
+   "sha256": "33c01fc2a3ace0ec29c1ffcf1b656625a354a93dfa7a2384fcf0ebccec9a1a1e"
+  },
+  "chap1_section_1.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+   "sha256": "471cdf4b696ed24d5a8bc1e4b5cdc4ccbe5f515d79ed6c53d765fe311bc3f9c2"
+  },
+  "chap1_section_2.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html",
+   "sha256": "db53a503d285e5ee6b690ead8c019820dd1d7214cd5cc8bdb896fb833d1694f3"
+  },
+  "chap2_section_1.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
+   "sha256": "8f130160c9ffaf399b7f3de5f3f0ed282bf268f838f81fa3ad57c585dbb8206d"
+  },
+  "chap2_section_2.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_2.html",
+   "sha256": "2afa1f8791229a9f48fc7e0b4bf77ab95d782eb1280df2808bdbee701598bf55"
+  },
+  "chap2_section_3.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html",
+   "sha256": "d456bcaf62de14a3cb23e9e2dd004855a2ba6e3471cfd602459ca3f0aa32586d"
+  },
+  "chap3_section_1.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html",
+   "sha256": "8c2f6040eec399e5a00504ac07755b7dc070694094673229f5ca69b928d60743"
+  },
+  "chap3_section_2.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html",
+   "sha256": "e70e0842b631132db6dd11748cd0477d8aa26c8e1dac9ca4b3ec17955bcf53ce"
+  },
+  "chap3_section_3.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_3.html",
+   "sha256": "c4bdbcdf8d26a94d1e68fa02724085cb9203885d24c4f4824d8ecd2d81aa8d20"
+  },
+  "chap3_section_4.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+   "sha256": "dc43215f1425cada58b7a93cdb81d615d0cbad83392c1a22afabecdcf5307182"
+  },
+  "chap3_section_5.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_5.html",
+   "sha256": "915f2da12ae54ec52f2760e104150e5132828f8cc9552ca8d35afd70168ef99a"
+  },
+  "chap4_section_1.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+   "sha256": "dccf566419e967c74638035642d4466bb6428ad1f8533dba5b8e9695fe5d020f"
+  },
+  "chap4_section_2.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+   "sha256": "bc57ea161962555803766d94b103b6920cd0844a4f0793888c81629a774b1aa1"
+  },
+  "chap4_section_3.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+   "sha256": "c619bc8203751a60415e34ef2c43b4d3a83139d04aab3a87326db078a86aa661"
+  },
+  "chap4_section_4.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html",
+   "sha256": "58c7d1649da9328164bb47bbcf245dbe5137dff4138f9725a3f32f51be74cfab"
+  },
+  "chap4_section_5.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html",
+   "sha256": "04abfdc1d01dbccd1f89d8654ed02bd84d1ef679d3433a04297d0bdf7a065160"
+  },
+  "chap4_section_6.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_6.html",
+   "sha256": "e99e23f61bf48e8c2f05bca7f7a0413b9197d7e69ddb1880f0230b8099de7276"
+  },
+  "chap4_section_7.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_7.html",
+   "sha256": "17bd3094f1fce7461d22a3f781f741040c424fcb81af5409b961074d1d62137e"
+  },
+  "chap5_section_1.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html",
+   "sha256": "84074f19f7616b09163edc7ccd270df3bb3bc8537826f362bff867e626441400"
+  },
+  "chap5_section_2.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html",
+   "sha256": "a168861cebb8ffc7b011391c735c70af1f5ac139ddbbd98bb25bc8ca46c2adef"
+  },
+  "chap5_section_3.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html",
+   "sha256": "7096dea3a800020df7e4a667b60a468a782aa024211303fb9bf231d8c07d7c86"
+  },
+  "chap5_section_4.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html",
+   "sha256": "f0779823edb9e42d1d59851c6e6ef5d51ab17b96acb4c6e8dfc7515ced67c36e"
+  },
+  "chap5_section_5.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_5.html",
+   "sha256": "d8247a069492ec48dee8468595340114124402404467c9386294d04d28704743"
+  },
+  "chap5_section_6.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_6.html",
+   "sha256": "bcad0ab916b5fe74ed06d00a7cdc71f46279e575aff8bcd686534291a5ef36e8"
+  },
+  "chap6_section_1.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_1.html",
+   "sha256": "781f545964f4ed5271fde3d803e638d678cc102af2edd445b348f594f171d177"
+  },
+  "chap6_section_2.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html",
+   "sha256": "8aabaaae96a1bf400c47b1ce325089ea2574c74768f90b00aa5e3cabea661eac"
+  },
+  "chap6_section_3.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html",
+   "sha256": "8990ad29884faacbd6a24af12d04c8b3d2b5c51703f8f00713b387143c03c1ea"
+  },
+  "chap6_section_4.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html",
+   "sha256": "613507a5dbe161b782562c85bc23a5c1ff7c7bdfd721347ed32884632616b743"
+  },
+  "chap6_section_5.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_5.html",
+   "sha256": "c5faf4b12bfe7888ace451709068dbab208663e11996bf4a075e2dcc8af86a6e"
+  },
+  "chap7_section_1.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+   "sha256": "ba0db458a7422d1d90c812de79abaf41bba5cb9023ba18a284a566ca38a02b89"
+  },
+  "chap7_section_2.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html",
+   "sha256": "45ffe68fe3fa613cdd1a8314e309c8815eac413abf7233440d15d974b7ebba57"
+  },
+  "chap7_section_3.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_3.html",
+   "sha256": "8ccccad8ba1f6c6811e6e0432b61de19d4a5b7606507ebc429c83e884b9b2d2d"
+  },
+  "chap7_section_4.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_4.html",
+   "sha256": "9d59cac1cdaf8635440efe3118d688e33a12f5b06a9288104d92463707540eeb"
+  },
+  "chap7_section_5.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html",
+   "sha256": "91664135948ebe6f4fdb73d4438fefb1787c3255ab6aec3820a57046f55ec52f"
+  },
+  "chap7_section_6.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_6.html",
+   "sha256": "1c3484264f3241d26154d5fa1882a1af2d549fb17cae55926fb50d2691286ff2"
+  },
+  "chap7_section_7.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+   "sha256": "91769b87dc0a4431d9d91487b150659a517ddaa9374639211e2314e39b9f6e49"
+  },
+  "chap8_section_1.html": {
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+   "sha256": "18e2326bd6ab8e51b7f26f0735f25cab424cb6d8208475aefd2c959ed3d94ed2"
+  }
+ },
+ "documents": {
+  "train": {
+   "chap1_section_1": {
+    "bytes": 103956,
+    "tokens": 39425,
+    "sha256": "0a6b2f1bd70a44ca13a224f7d779ca1147c032ef29e4087e9fb615ebbe194b61"
+   },
+   "chap1_section_2": {
+    "bytes": 24706,
+    "tokens": 9326,
+    "sha256": "2d53fa2941e2cd08812e62d3dfc3e95890b7a3fc36e70cd3a60062b29065a6d0"
+   },
+   "chap2_section_2": {
+    "bytes": 4758,
+    "tokens": 1793,
+    "sha256": "50c23fe5f0a70f98d386c21df695d08bcbe5306df3300cdb0f3ad4205889f1b7"
+   },
+   "chap2_section_3": {
+    "bytes": 27223,
+    "tokens": 10643,
+    "sha256": "c15b24560e747051ac257123d7e772b7b39e2a7103c866bea76e444efeff50e3"
+   },
+   "chap3_section_1": {
+    "bytes": 2185,
+    "tokens": 810,
+    "sha256": "883ba1479c7057b4e6d26e53cb22dcb17a66a71a8999a724757fa9f2b15b5c2d"
+   },
+   "chap3_section_2": {
+    "bytes": 22797,
+    "tokens": 8221,
+    "sha256": "b4f4523e140b0c57f365e3abebbd59cb08717da564f156dcce950178746bd2d1"
+   },
+   "chap3_section_3": {
+    "bytes": 897,
+    "tokens": 332,
+    "sha256": "618e4c19a2a3243b3c59c68c0cf6324fd50c195f1fb2de8ed3a8aeadd580641d"
+   },
+   "chap3_section_4": {
+    "bytes": 7601,
+    "tokens": 2753,
+    "sha256": "4d2775b90928ab847575e40acd5ddf3de11f2b3a374bbc555bef57faaff0ed00"
+   },
+   "chap3_section_5": {
+    "bytes": 29411,
+    "tokens": 11044,
+    "sha256": "8bca0de1b9e46c548a386d25038d8f59dda448931e444718d13768ecb287d4f9"
+   },
+   "chap4_section_1": {
+    "bytes": 54955,
+    "tokens": 20820,
+    "sha256": "10423ffa7f21e6990c06328c25f1909d38cc3256a1511a3b9cfc24c54165ea5a"
+   },
+   "chap4_section_2": {
+    "bytes": 17450,
+    "tokens": 6979,
+    "sha256": "3b66423aaa660cc05f631e34e6d1652f9634f344aa238ea9431b1f768485a36f"
+   },
+   "chap4_section_3": {
+    "bytes": 66899,
+    "tokens": 24475,
+    "sha256": "d44b91f38218ca709a666f25dd4a7296b0b678bab42eaa0e3255b3b80a996f4d"
+   },
+   "chap4_section_4": {
+    "bytes": 38785,
+    "tokens": 14379,
+    "sha256": "15214db3d7ce00c20b3c4574778f328219da69497a6a74baaefb1b4798318011"
+   },
+   "chap4_section_5": {
+    "bytes": 39494,
+    "tokens": 14912,
+    "sha256": "8f5ec23c75fd3869623959e5d73158a0ba36ed462d562d5f05c3c3f8266e0e89"
+   },
+   "chap4_section_6": {
+    "bytes": 19850,
+    "tokens": 7425,
+    "sha256": "4ef90ff89750c853fc9390202b7d5cde38221798d46f6677dc57401070f24fc2"
+   },
+   "chap4_section_7": {
+    "bytes": 5691,
+    "tokens": 2224,
+    "sha256": "515e8e6ec0546e83fbfd64ee410d742d446a21ed06b80181f8aeefa259aa675e"
+   },
+   "chap5_section_1": {
+    "bytes": 41382,
+    "tokens": 15953,
+    "sha256": "4a0ebdaa24bbf31c4af93d7ff674b18460221dc57d33d0b3266d1f0ebefb8855"
+   },
+   "chap5_section_2": {
+    "bytes": 38865,
+    "tokens": 14983,
+    "sha256": "79bf7e3e2ea80c73f027329a7ba15c010838d549fdb81bb64fbc262d0617e813"
+   },
+   "chap5_section_3": {
+    "bytes": 40043,
+    "tokens": 15098,
+    "sha256": "ee4cfef93a93f4da4becde7efdb3829524dc9fe1c2b7b9f15022256d842c07fa"
+   },
+   "chap5_section_4": {
+    "bytes": 140400,
+    "tokens": 51727,
+    "sha256": "3f651b9f5298d7e2d836b5b7021bf788c51d7fdcb2bbb9d5a38cff1e32178620"
+   },
+   "chap5_section_5": {
+    "bytes": 24978,
+    "tokens": 8868,
+    "sha256": "8d8d8ffce3fef6a071f09ba97587cdf0d28b91f7b8cfc35aedc007b2068d70cf"
+   },
+   "chap5_section_6": {
+    "bytes": 27474,
+    "tokens": 9884,
+    "sha256": "c68f36d380cda5b7c571a477625dd0b5c22c0b296cba8be3b856e6d1fccafa09"
+   },
+   "chap6_section_1": {
+    "bytes": 1525,
+    "tokens": 578,
+    "sha256": "7aede209ff1d253df4547cfc9cb17cbac6771744554717edc2a02756eca96fe3"
+   },
+   "chap6_section_2": {
+    "bytes": 17290,
+    "tokens": 6804,
+    "sha256": "7822f287d6da61bf82523db9be03dc273dc21ae57a6d8732c4b89d0d03fa4e98"
+   },
+   "chap6_section_3": {
+    "bytes": 13581,
+    "tokens": 5346,
+    "sha256": "4d275a9ce7c58018ec138756e06f3a701374d391bd1366f7c5956b07eacb12ea"
+   },
+   "chap6_section_4": {
+    "bytes": 6879,
+    "tokens": 2634,
+    "sha256": "ad99de483cbf37c45ba4831bed95924b9313af4601e65e7957610bca0396efdd"
+   },
+   "chap6_section_5": {
+    "bytes": 1178,
+    "tokens": 463,
+    "sha256": "f0c0ca555c6926076dab75d4b21f9f13b51c8171a47ae48cc93329f66d4d7331"
+   },
+   "chap7_section_1": {
+    "bytes": 119956,
+    "tokens": 49583,
+    "sha256": "d111755b67ff087770927a802562c9dd8b2ae4a45dd5fb0a832a9695ea06c16d"
+   },
+   "chap7_section_4": {
+    "bytes": 16099,
+    "tokens": 6048,
+    "sha256": "5ab58b6cca59e2600bb1988be45068109678a699cec69da822474ec7464b9bcd"
+   },
+   "chap7_section_5": {
+    "bytes": 5143,
+    "tokens": 2113,
+    "sha256": "efefdf98f9f390de862fb6c15dd1b2d241f07168d4d86f4908d1d921ba440dfb"
+   },
+   "chap7_section_6": {
+    "bytes": 56091,
+    "tokens": 21651,
+    "sha256": "d87da50b5b5adadb5e9345a9e2a5fe363cb53144ce84bcbe4ae249b324ae41cf"
+   },
+   "chap7_section_7": {
+    "bytes": 9751,
+    "tokens": 3640,
+    "sha256": "82176845ebb7a6dcefec77da268b3804c1e2799ca89aa88d8eb946db3dc25446"
+   },
+   "part-1": {
+    "bytes": 62157,
+    "tokens": 22229,
+    "sha256": "3c427f3e4acc5201eeb005104f23be9be73f280ea068fd9f83e5fdc166ddfc93"
+   },
+   "part-107": {
+    "bytes": 54160,
+    "tokens": 19148,
+    "sha256": "802912126def5f08ca6758f26604d830bd97e37e70ef5b50a897cacb1104eacd"
+   },
+   "part-119": {
+    "bytes": 63676,
+    "tokens": 21363,
+    "sha256": "51e56ec1014b0ff147a418437537ae8459c820d239461c3d24cffd79f524a53f"
+   },
+   "part-121": {
+    "bytes": 674866,
+    "tokens": 234067,
+    "sha256": "eed4b7feea0a917499e72288b039ede72e979199c91c1a50ae5a37bcd1e17cab"
+   },
+   "part-125": {
+    "bytes": 149396,
+    "tokens": 51842,
+    "sha256": "63cf1db5282b8cee82955def97e3dcffa2fc7ca7fcd7d3a6c3a783586f05ac45"
+   },
+   "part-129": {
+    "bytes": 45442,
+    "tokens": 15284,
+    "sha256": "95c7f0f3a2bfed7ee3d58617cde0ee807fc0bda8e06129be6e964dca4cef5eae"
+   },
+   "part-135": {
+    "bytes": 335928,
+    "tokens": 115322,
+    "sha256": "95dbb84f894f75434e34fb0117c043bc9bd61ba839839c7b86a39aa5426093ac"
+   },
+   "part-137": {
+    "bytes": 23299,
+    "tokens": 8171,
+    "sha256": "93a13613df1db20271a62ce7bba7a8daf435caa62646c2216bc41b60830dc6ef"
+   },
+   "part-142": {
+    "bytes": 45953,
+    "tokens": 15384,
+    "sha256": "3ed87485e51a5d811412e4bd46dbcf87cfe8664cb4b771c318a83e3026457859"
+   },
+   "part-147": {
+    "bytes": 7615,
+    "tokens": 2645,
+    "sha256": "a9de70e5e57c1f0d0d77202386994037f3385024998e42774e9191e02b6406b7"
+   },
+   "part-150": {
+    "bytes": 30203,
+    "tokens": 11021,
+    "sha256": "f544bee47d0169139cc155eb2c69f5cbcdc3da0fba2f2242f77f153de2105587"
+   },
+   "part-151": {
+    "bytes": 111371,
+    "tokens": 41664,
+    "sha256": "f69751febdd06f9465e6734b18f64d666ad1986f3050f7d30e867a0e9632b798"
+   },
+   "part-152": {
+    "bytes": 86164,
+    "tokens": 32170,
+    "sha256": "cd7cdf71a56148a7a14b9b7fedb1dedd4954af9e9bc3f99de0ba0ea53454a37e"
+   },
+   "part-157": {
+    "bytes": 7612,
+    "tokens": 2807,
+    "sha256": "f2b4eab4e4583512df88adfad54baeb3ebc4e63681b1fa8f53e9658e5e361e55"
+   },
+   "part-158": {
+    "bytes": 86242,
+    "tokens": 32318,
+    "sha256": "2623cb58edda3701602978b1a2fcea269fe15cedc99578c6fb96727a2909c923"
+   },
+   "part-161": {
+    "bytes": 75201,
+    "tokens": 26895,
+    "sha256": "cd96f46b6dba6534250c701a29837f9c87fa5c7ac7cdde46d56d6d1aa713025c"
+   },
+   "part-171": {
+    "bytes": 176435,
+    "tokens": 63651,
+    "sha256": "f482b7204675544611eb10e6aef33455da3aef9b60791809519dd382a94f6edf"
+   },
+   "part-21": {
+    "bytes": 147923,
+    "tokens": 50539,
+    "sha256": "e4184f5a2320c2256bd54bfa35d6af8f3c60458f9ee6d18b63508b8c04a5c75d"
+   },
+   "part-25": {
+    "bytes": 598479,
+    "tokens": 219247,
+    "sha256": "633ec11761cca2035592ac48b668827812bf0eba114d9ca3dbe60b29e62f4856"
+   },
+   "part-26": {
+    "bytes": 47932,
+    "tokens": 16871,
+    "sha256": "cf5f822760e924c360c28490f9741e39b0ab9cda557538083f2a50aa4d716fdb"
+   },
+   "part-27": {
+    "bytes": 244491,
+    "tokens": 88709,
+    "sha256": "67f2021b0f16e3b48fe2033a87c06fa22db657611b6343e73193ea4d3e2b6c90"
+   },
+   "part-29": {
+    "bytes": 233936,
+    "tokens": 84859,
+    "sha256": "198154eeee70383063cb58835e00b959f5f68a0a0a8c1e6cc3fb658d697a4eab"
+   },
+   "part-34": {
+    "bytes": 49563,
+    "tokens": 18734,
+    "sha256": "fb34d03970b30b8152ab474f0f7956066d6deeebfc1be8a54a6a6a34c6fda974"
+   },
+   "part-36": {
+    "bytes": 46463,
+    "tokens": 17063,
+    "sha256": "348e4784a834b17785935299295fe33c88a9eb2498dde6b47b27d353a162bc4b"
+   },
+   "part-39": {
+    "bytes": 5077,
+    "tokens": 1839,
+    "sha256": "d2d78d5634c8cc48d9b8b3031db6213df290033d058789c20fe6125305575c83"
+   },
+   "part-43": {
+    "bytes": 31382,
+    "tokens": 10579,
+    "sha256": "f2c47201d777cf84b7b52209cc819878d238771181f65c955116da1821f1b57c"
+   },
+   "part-45": {
+    "bytes": 22299,
+    "tokens": 8287,
+    "sha256": "246aec7dd6915e82928bbe348477b2e54bf906708eb31161407edd42d3b64a3c"
+   },
+   "part-47": {
+    "bytes": 47491,
+    "tokens": 17834,
+    "sha256": "128ebe94584c9d565447b831b2b4447a25f3629044f3ec275c305a1899916cda"
+   },
+   "part-60": {
+    "bytes": 47763,
+    "tokens": 16672,
+    "sha256": "ce9fa48764bd3148e8e6ae6983c4afaa4936c842a6b4b09068b3db0991db5054"
+   },
+   "part-61": {
+    "bytes": 433387,
+    "tokens": 148723,
+    "sha256": "7ab984d85d88283cde0077f8f831ed94a6e1a86096ea37e75d2b600f66f3f221"
+   },
+   "part-63": {
+    "bytes": 34670,
+    "tokens": 12171,
+    "sha256": "4caef75010f49ac4ebfbf4c8301d670f6c5045ac140881937e004d62f2c44038"
+   },
+   "part-67": {
+    "bytes": 27973,
+    "tokens": 10696,
+    "sha256": "24948dc4c0745bfb1ec1e1658b8e1c937da85a3dd1fb7b81d9f36b5b4b6b01ea"
+   },
+   "part-91": {
+    "bytes": 507796,
+    "tokens": 178118,
+    "sha256": "e7a3f1b33de676a5af3ec714da422bdc53e74d92d14a6d17eda6c293c8f47c9e"
+   },
+   "part-97": {
+    "bytes": 7668,
+    "tokens": 2747,
+    "sha256": "11762d12ae2c4a1147e8e9d8b9cff0a09a8ade7469d2984cade36a89f4de5029"
+   }
+  },
+  "validation": {
+   "chap2_section_1": {
+    "bytes": 22403,
+    "tokens": 8565,
+    "sha256": "24f6f92ef518d499b9248b8fbce6576168d55dbf3c5bcaca93a10cebf297ab20"
+   },
+   "chap7_section_3": {
+    "bytes": 15614,
+    "tokens": 6068,
+    "sha256": "cecd5e0b933f522718650285fdcd5f14819648c90948265f31d0ff7268a00634"
+   },
+   "part-139": {
+    "bytes": 87881,
+    "tokens": 30762,
+    "sha256": "947d9ce462960057ad1e33cc6ddfb8b5898cf4635996e0e352a40bbf6dc1b3d0"
+   },
+   "part-23": {
+    "bytes": 57206,
+    "tokens": 19766,
+    "sha256": "1a51a4d9ae9a87f89f8bbcdd8f679bca5292177a16e9cf47e76e838df9e97317"
+   },
+   "part-65": {
+    "bytes": 59064,
+    "tokens": 20975,
+    "sha256": "bf54fd69afb0790043d18a38b952cd7775d92a9e46f08458f94189f5bb1f75b2"
+   }
+  },
+  "test": {
+   "chap7_section_2": {
+    "bytes": 5668,
+    "tokens": 2224,
+    "sha256": "65654254c6ecbf0392f6c5a878afe3c7a206dee0233273aeaee5d536184aa9b7"
+   },
+   "chap8_section_1": {
+    "bytes": 33691,
+    "tokens": 13609,
+    "sha256": "53cb8d53cb39652d6cfc3cfc1e0e38586e0b40ee020311c7c31df0fc11c2172a"
+   },
+   "part-141": {
+    "bytes": 60672,
+    "tokens": 21546,
+    "sha256": "20e0dfa4b50f7d9b90b7c27224782f18adcd3283093b09e9574ee07c6b5a2eb1"
+   },
+   "part-145": {
+    "bytes": 47634,
+    "tokens": 16081,
+    "sha256": "74cdf1077a5963c0e46460c9a3206c76af3f244b1c78ff88551483ae6f8b2e9b"
+   },
+   "part-33": {
+    "bytes": 147656,
+    "tokens": 53360,
+    "sha256": "f6358a2b96b29f80fbde02759c411ae194163f4af7a07c1d235310de38a34325"
+   }
+  }
+ },
+ "duplicates": 4373
+}
