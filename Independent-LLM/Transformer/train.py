@@ -52,7 +52,7 @@ def evaluate(model,data,total_bytes):
     nll = torch.stack([loss(model,b,"sum") for b in data.split(BATCH)]).sum()
     return nll.item()/math.log(2)/total_bytes
 
-def main():
+def main(cfg=CFG):
     if (OUT/"best.pt").exists():
         raise FileExistsError("Use a new AX_TRANSFORMER_OUT directory for another run")
     torch.manual_seed(SEED)
@@ -60,10 +60,10 @@ def main():
     training = windows(groups["train"])
     valid = windows(groups["validation"])
     nbytes = sum(len(codec.decode(x)) for x in groups["validation"].values())
-    model = Ax().cuda()
+    model = Ax(cfg).cuda()
     opt = torch.optim.AdamW(model.parameters(),lr=.0006,betas=(.9,.95),weight_decay=.1,fused=True)
     steps = math.ceil(len(training)/BATCH)*EPOCHS
-    run = dict(config=asdict(CFG),seed=SEED,epochs=EPOCHS,batch=BATCH,steps=steps,
+    run = dict(config=asdict(cfg),seed=SEED,epochs=EPOCHS,batch=BATCH,steps=steps,
                torch=torch.__version__,device=torch.cuda.get_device_name(),precision="bf16 autocast",
                params=sum(p.numel() for p in model.parameters()),curve=[],validation=[])
     run["initial_bpb"] = evaluate(model,valid,nbytes)
@@ -104,7 +104,7 @@ def main():
                 best = bpb
                 run["best_epoch"] = epoch
                 tmp = OUT/"checkpoint.tmp"
-                torch.save(dict(config=asdict(CFG),weights=model.state_dict(),epoch=epoch,
+                torch.save(dict(config=asdict(cfg),weights=model.state_dict(),epoch=epoch,
                                 merges_sha256=sha((OUT/"merges.json").read_bytes())),tmp)
                 tmp.replace(OUT/"best.pt")
             print(epoch,bpb,seconds,flush=True)
@@ -117,4 +117,8 @@ def main():
     save("training.json",run)
 
 if __name__=="__main__":
-    main()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--size",choices=["10m","49m"],default="10m")
+    size = parser.parse_args().size
+    main(CFG if size=="10m" else Config(width=512,layers=16,heads=8,kv_heads=4,ff=1408))

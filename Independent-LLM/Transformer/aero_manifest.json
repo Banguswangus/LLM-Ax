@@ -1,0 +1,650 @@
+[
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aerodynamic-forces/",
+    "title": "Aerodynamic Forces",
+    "source_hash": "984a543d09dd698f658f7053f7de6e8ed2607d1fec3aa0d3ebe2c4729005f999",
+    "file": "nasa-aerodynamic-forces.txt",
+    "bytes": 5445,
+    "sha256": "1513ec3f67e0b3a793baf0b16713880458d82c8dd31fa8ddd218d768e36cef3d"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/dynamic-pressure/",
+    "title": "Dynamic Pressure",
+    "source_hash": "9aea4c84ca23fcd9d9bb4e122a8c2e271fcc9495b09d8274d16db0cc3e937a61",
+    "file": "nasa-dynamic-pressure.txt",
+    "bytes": 3155,
+    "sha256": "ac77e1196bc12b015dbc3d151754f67cfa239485c76908745da9ef56aec7b34b"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/center-of-pressure/",
+    "title": "Center of Pressure",
+    "source_hash": "691a451808dd154034dd3bc8a14284ddfa69c64f180b9e57ddd746d9b93798ee",
+    "file": "nasa-center-of-pressure.txt",
+    "bytes": 4255,
+    "sha256": "518649b46483d2c1ed1ba455dce299146737d10cfae9c050671b98bc530cf537"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aerodynamic-center/",
+    "title": "Aerodynamic Center",
+    "source_hash": "f7e853cfec588ae88c5fbdace21cbb5f6f7d9a393587f095f0cac8bfa389bc7b",
+    "file": "nasa-aerodynamic-center.txt",
+    "bytes": 2857,
+    "sha256": "d7ce67d55b5ec7bacf460936e6874299cead452744bd90c9967852ed4a282713"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/spcal/",
+    "excluded": "interactive or calculator page"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+    "title": "Boundary Layer",
+    "source_hash": "b3f63942d236b49e05cbac86968dcfaea269d1b17294ba7bcb89104a3dd57b4a",
+    "file": "nasa-boundary-layer.txt",
+    "bytes": 4639,
+    "sha256": "eb2c1b0e72b1c32fa4dfb9170dbee2799dd2249785797bc850246186f64f1f5d"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mass-flow-rate/",
+    "title": "Mass Flow Rate",
+    "source_hash": "37f55ca0973d4ea51fc939dc87e6291bb8c2f56fee7a97843290b39ad963ba43",
+    "file": "nasa-mass-flow-rate.txt",
+    "bytes": 2943,
+    "sha256": "6027cff29ea61aafe4c29bbe3cc282885bce5b6f7e318b913a036af09dbd23c8"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/definition-of-streamlines/",
+    "title": "Definition of Streamlines",
+    "source_hash": "de65cfcc09d9d0aced02f99d74b1a2fe4867bf83382b75bb55f8aa2ae99de075",
+    "file": "nasa-definition-of-streamlines.txt",
+    "bytes": 2056,
+    "sha256": "adbaea8c8ba1df18754e1efe0f7c6a6f5eb68fa61d7c36227d80d9c4a82091df"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/basic-object-motion/",
+    "title": "Basic Object Motion",
+    "source_hash": "08eca7527389ecb64e774c4d8acc76486cfd1e2cf92519b4fe22c921823f1d85",
+    "file": "nasa-basic-object-motion.txt",
+    "bytes": 1742,
+    "sha256": "9cc5787b28f6282653826a6ffe38ca16bde1eb6a846dcc33a2cc0b429da904b0"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/object-motion-due-to-a-side-force/",
+    "title": "Object Motion Due to a Side Force",
+    "source_hash": "f85ed18a8c2fe8f7898cf68f55bc2b3c9d66028ade94692059cf8ad083e2877d",
+    "file": "nasa-object-motion-due-to-a-side-force.txt",
+    "bytes": 2991,
+    "sha256": "1944987b7a1c2310d4e61f0cdd28f0befea1861270a7f9eb6af4bb2ff9a341e0"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/fltcalc/",
+    "excluded": "interactive or calculator page"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+    "title": "Newton\u2019s Laws of Motion",
+    "source_hash": "476864ed0be26c152cac169288c66c193a992dd32784df73dac6944caec1def9",
+    "file": "nasa-newtons-laws-of-motion.txt",
+    "bytes": 4294,
+    "sha256": "47fdea1925d2ba17ed5b249262bf43bb41e2db1e77dc15f93bdeb28ee6343179"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/motion-of-free-falling-object/",
+    "title": "Motion of Free Falling Object",
+    "source_hash": "c0eb32054be5e7d9cec21d9ff724a79b0248e2b1c16a2defaac29ff7fd15c6c6",
+    "file": "nasa-motion-of-free-falling-object.txt",
+    "bytes": 2217,
+    "sha256": "4ca903c9eba883ec5142e62bcd28b122ac8fa7babd108f11967b786d1e870fc7"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/free-fall-without-air-resistance/",
+    "title": "Free Fall without Air Resistance",
+    "source_hash": "6e331238cc8eed30a1e0cc292449484b65522bca08d4635dc4b8b4452c3f0429",
+    "file": "nasa-free-fall-without-air-resistance.txt",
+    "bytes": 2508,
+    "sha256": "7a11f0aad327c3756ce9d8a3e5422e143cb1dcb0fd585230a672308170499e3d"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/falling-object-with-air-resistance/",
+    "title": "Falling Object with Air Resistance",
+    "source_hash": "63a7ed594fc698161e55d33c8f3083c336027d63b1f1b1c3eff9b33cf39d464f",
+    "file": "nasa-falling-object-with-air-resistance.txt",
+    "bytes": 2024,
+    "sha256": "3b0c92639c2aba4178e8a8768eed9de10e9de80869967a922214b0ef854b9f0f"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/termvel/",
+    "title": "Terminal Velocity Interactive",
+    "source_hash": "83c5a09873f4238d8e45aae0a5fc34836fdc806e54514808b88e8d7bfda6c306",
+    "file": "nasa-termvel.txt",
+    "bytes": 3748,
+    "sha256": "6dc29d8cc1fd332e2b628e81fb8d233777f133103cc1890fe48eab211cb0d0fe"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/enginesimr/",
+    "excluded": "interactive or calculator page"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/simplified-aircraft-motion/",
+    "title": "Simplified Aircraft Motion",
+    "source_hash": "6c61a4ef6c65f006358d6b8a5ab1a8880f5163502393d5475529db26f6a9cb96",
+    "file": "nasa-simplified-aircraft-motion.txt",
+    "bytes": 1808,
+    "sha256": "0f007084740d05f7a06bc6a69206efcdd9031bd3f86d49af36e405399fdb1daa"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-motion-newtons-first-law/",
+    "title": "Aircraft Motion - Newton's First Law",
+    "source_hash": "c28bd7cc0cc7d821afa1ca7166cc038de1c394555469d41c842502fd29ca6167",
+    "file": "nasa-aircraft-motion-newtons-first-law.txt",
+    "bytes": 3105,
+    "sha256": "0278070b71086ff1fc8ad65036f537fb3c250afaadd7687f839e9bc0c662272f"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-translations/",
+    "title": "Aircraft Translations",
+    "source_hash": "c9c8841c0b755efe588d16deb45179bd28b21f194cfa23fede1215299e56cacf",
+    "file": "nasa-aircraft-translations.txt",
+    "bytes": 3880,
+    "sha256": "0143c2a34871aec1f988afbfb86523281ee6bdf76c5ee6f4f528370db40699c1"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+    "title": "Aircraft Rotations",
+    "source_hash": "08692bde75ca5c56757156e2ce37e6378ca4ddf1387cb0bad89d975dbcc17a22",
+    "file": "nasa-aircraft-rotations.txt",
+    "bytes": 1910,
+    "sha256": "ac0360d830bb68c0216a34ad29c5393825e81c91b3ac8db2707346de897bb437"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/banking-turns/",
+    "title": "Banking Turns",
+    "source_hash": "a4bdbd613c36f779923e7e5e905c4626a30965bf5e068ea9a4b39e121149bbd0",
+    "file": "nasa-banking-turns.txt",
+    "bytes": 2171,
+    "sha256": "91bebcabaf4fe69e7117beb0ae5fa12ba8ab4955a42fec1c82a9bd8458fdcaf2"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/range-constant-velocity/",
+    "title": "Range - Constant Velocity",
+    "source_hash": "cebeb23b02e09b239bebcd4e51fba0eb54c54f45fe26f097e5f5aa7ff1759ad0",
+    "file": "nasa-range-constant-velocity.txt",
+    "bytes": 3035,
+    "sha256": "73182103f3fddfe0647e4e608fab05acd879e723f3e9ae663a5e998a4c966655"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/maximum-flight-time/",
+    "title": "Maximum Flight Time",
+    "source_hash": "8e63a160f65680e2e08f447cb83ccb330dfd1d2ac0f8622aa1fc450678686ba3",
+    "file": "nasa-maximum-flight-time.txt",
+    "bytes": 3481,
+    "sha256": "8d45e2ba4929e447a1933a760a69a3c55ccc2af6b172a7ebc904ba35003ecdfe"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/range-summary/",
+    "title": "Range Summary",
+    "source_hash": "1bb7e9f7e90d04657e1a3256a4371dadc0e42c68004f469d2928137af0d902b4",
+    "file": "nasa-range-summary.txt",
+    "bytes": 2220,
+    "sha256": "decb0ae71df672aa781f30f9a721a19a37c66be5200bf0e14294061c2c887355"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function/",
+    "title": "Airplane Parts and Function",
+    "source_hash": "1e86898887785cff2d0a195a8931458b492c97a5fc3dc0da155abbcbc6ea99ad",
+    "file": "nasa-airplane-parts-function.txt",
+    "bytes": 4102,
+    "sha256": "917a9014ffbc7f81ae4df5e130722447f8a4869074666949f4499c519166118b"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/fuselage/",
+    "title": "Fuselage",
+    "source_hash": "c85d9fee30bca79b840f0a53a22eb4d4dacee3f3d130cb76d23132418b5f136f",
+    "file": "nasa-fuselage.txt",
+    "bytes": 1648,
+    "sha256": "943594c313def411a70c4f365abfe2c30969943304af9b6f3f4870e09c08c4f9"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/turbine-engines/",
+    "title": "Gas Turbine Propulsion",
+    "source_hash": "26450776afcbbbc9bb15e9cc6ca1d5b55abae0183277006fafc4aeef52da46ce",
+    "file": "nasa-turbine-engines.txt",
+    "bytes": 2795,
+    "sha256": "5578e76037b9dc1a5550a87cb01091684440471fcb800a157ad202cea4f4ba81"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/winglets/",
+    "title": "Winglets",
+    "source_hash": "20d0c9f8bfe7e9a700f1d976d34c55053322c885b08e2a6221c9a4137bc06943",
+    "file": "nasa-winglets.txt",
+    "bytes": 4673,
+    "sha256": "2b0527b38611977d3e32405d833db26e540088e071f61f3154017db5a3c6c70d"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ailerons/",
+    "title": "Ailerons",
+    "source_hash": "f5254e53948ffca0997c272af137cd3cf09eb6d1fdfe7d230727c23eec165d81",
+    "file": "nasa-ailerons.txt",
+    "bytes": 2193,
+    "sha256": "09efe71c6983541281f7fc8dfa840b2bd7f72e76586afdeb902d5975d4bf7c67"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flaps-and-slats/",
+    "title": "Flaps and Slats Interactive",
+    "source_hash": "ec97b8b926778d35c45915ee95c4ac5ccf01f221b1d3b9d15fb99192ff591603",
+    "file": "nasa-flaps-and-slats.txt",
+    "bytes": 1451,
+    "sha256": "0790e77de8f0bd24e13733f126129d26f972f425fa5ab07febb5e3fc12357a72"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/pitot-static-tube-speedometer/",
+    "title": "Pitot - Static Tube - Speedometer",
+    "source_hash": "f474e1c6e5bc87cfa7f6fce664a8422eb91dee8a8518e44b1e5d348979be530f",
+    "file": "nasa-pitot-static-tube-speedometer.txt",
+    "bytes": 2380,
+    "sha256": "8e82fef5de2675ca4c36aebe1f5a8b61221a9b2a411d2696978650e636ca756b"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+    "title": "Four Forces on an Airplane",
+    "source_hash": "fd5ddfe4587adcae9c4c8d8e7bd77dd66e9b7d9ed70c8914a52c25936aa947fb",
+    "file": "nasa-four-forces-on-an-airplane.txt",
+    "bytes": 4784,
+    "sha256": "0615e1e003f000f3c0310a26faf1cbe15ea9285ac1a42c5a370813615a7598be"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-weight/",
+    "title": "What is Weight?",
+    "source_hash": "6ef2af370ab000b00e4e5c17b66b7833afb614e9751101a3fca4bc92a79c0b31",
+    "file": "nasa-what-is-weight.txt",
+    "bytes": 3005,
+    "sha256": "32d8165ad0d72d0e196a422dac088e0606634d9f3a39911ed4969bdfdfd7382d"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+    "title": "What is Lift?",
+    "source_hash": "e13d5538399f776c94806911266ff9fde08646e0f1df48369604a19f7a145386",
+    "file": "nasa-what-is-lift.txt",
+    "bytes": 2681,
+    "sha256": "81e5fe2de054a0c5fcc63cc57ce1bb5c1d7afd7e508e1c27bd878ca866f3dab6"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-drag/",
+    "title": "What is Drag?",
+    "source_hash": "92bfa5b3103bf555aa92815cebcaeb397094597d8c6e4920bd37217eab66dbae",
+    "file": "nasa-what-is-drag.txt",
+    "bytes": 4865,
+    "sha256": "eeae735727a22bbcda2ce69f68b5854ed74bfc9d57bb2851c67414436a66a71a"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-thrust/",
+    "title": "What is Thrust?",
+    "source_hash": "30811cc161d075767bb28d283d716d869616bdc0bc6107a8138a5f5bf004bb23",
+    "file": "nasa-what-is-thrust.txt",
+    "bytes": 1454,
+    "sha256": "38c7d8f10e931aa27be22314c6adafe27c0f58249ec66e3626685d045d8285ab"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+    "title": "Lift to Drag Ratio",
+    "source_hash": "f269b7da2e8688327baf42fa2e84879037ff993f097f2a20e9cc408df8357a98",
+    "file": "nasa-lift-to-drag-ratio.txt",
+    "bytes": 4361,
+    "sha256": "0738738d94a70c1c6c2967003bed697200e6e4b435446b8098f2407a1d3ded52"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+    "title": "Thrust to Weight Ratio",
+    "source_hash": "0f46791b2727e96045c3b0fdbd02696a78f206331bcb249d3086bf5388e2e706",
+    "file": "nasa-thrust-to-weight-ratio.txt",
+    "bytes": 2807,
+    "sha256": "e569133e94e9b79a5bdbd48cd4805af27644fa923255f28d2090e0f0b49fe0c8"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/excess-thrust-thrust-drag/",
+    "title": "Excess Thrust (Thrust - Drag)",
+    "source_hash": "6365f7b5ba872eb656ec7f696fe75508299e34e9d5e64dbd4eeae0bf534ba9fa",
+    "file": "nasa-excess-thrust-thrust-drag.txt",
+    "bytes": 1363,
+    "sha256": "593eb37ea2f1ab5330c1cddb98753d7f3d3632f7f575fcc7768dd84db2ad6a98"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/forces-in-a-climb/",
+    "title": "Forces in a Climb",
+    "source_hash": "f34d9bb2ea7ce06014c55fd4ef04bca8699c8911223039aff1a43c6f028aa92f",
+    "file": "nasa-forces-in-a-climb.txt",
+    "bytes": 2563,
+    "sha256": "68f5e9d1c2d3e823c294e30366eedcc32e86c88465d6070bf73eea65d2d04f2a"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/vectored-thrust/",
+    "title": "Vectored Thrust",
+    "source_hash": "a9101499325d553b1bc41ef8a62c77fef64ab6501eb796eb400481348fabb426",
+    "file": "nasa-vectored-thrust.txt",
+    "bytes": 2336,
+    "sha256": "072f6349b5cbf4df81b5141ffc252d0db275a37bf37014434e2f11f09c607852"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-cruise-balanced-forces/",
+    "title": "Airplane Cruise - Balanced Forces",
+    "source_hash": "d65b8a8b8692c6933394acee015bcf67f34ab8366e7a27af1585fa6ba4da47d6",
+    "file": "nasa-airplane-cruise-balanced-forces.txt",
+    "bytes": 1739,
+    "sha256": "234a6105eb8490507f34074f898a55d1e07fb00a2a91fb756502a60cf3315d8f"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/trimmed-aircraft/",
+    "title": "Trimmed Aircraft",
+    "source_hash": "abb61c877e7e383eaab5387cb77aecb946750270457959eb7aa022846e77a0f5",
+    "file": "nasa-trimmed-aircraft.txt",
+    "bytes": 3503,
+    "sha256": "38cbeb804a8ff18e3db9b42bb7b2d4bb4ebda8a398697db19ec494678c723861"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/momentum-effects/",
+    "title": "Momentum Effects",
+    "source_hash": "3ca0521dd09a7171fcab0461740406b1fff01cee95295a4cfdd06762db1901f9",
+    "file": "nasa-momentum-effects.txt",
+    "bytes": 2893,
+    "sha256": "bdd7267afae9c5a41ac47a1d308385aa20a5810e602cf26f114a24ef69d42544"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilden/",
+    "title": "Density Effects Interactive",
+    "source_hash": "a5e33abf005417317810758070f4f04a9df567101cb5e79122283f104b4a7eea",
+    "file": "nasa-foilden.txt",
+    "bytes": 2011,
+    "sha256": "a31c5eaff3bf0c73ffba78d1521895164748851b27b2479e7b1a7095d104f8c0"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilvel/",
+    "title": "Velocity Effects Interactive",
+    "source_hash": "40e5e29463f888df43b1042af6787ca67c845722f00180a66488ebd6f1074d24",
+    "file": "nasa-foilvel.txt",
+    "bytes": 1195,
+    "sha256": "d56bb800ac60e031a712fe79564fb658230610e9b1372e5e6ae5d223a66c5a34"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/enginesimu/",
+    "title": "Engine Parameter Interactive",
+    "source_hash": "bb79ee84b6434220c0b8017bd5945d70963a4feb1a3e4c0b832d4751aebf60e7",
+    "file": "nasa-enginesimu.txt",
+    "bytes": 8101,
+    "sha256": "79661a1ee268aa0157b7d4544a7d48799ca268144c9d3713d1728219d6a392bb"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-force/",
+    "title": "Thrust Equation",
+    "source_hash": "e384f18f916af60923b0fcbc75cf69f25e5554657f1c62c4496e0bbf5c700558",
+    "file": "nasa-thrust-force.txt",
+    "bytes": 8210,
+    "sha256": "86600d3164a081e21d6e23d7fb9df368a96fd29083218731629b2f9160bc3dfe"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/determining-aircraft-weight/",
+    "title": "Determining Aircraft Weight",
+    "source_hash": "2a95fc3a0f53727aebeebec0a06ab1865d1aeb8dd65a5c5da5b7ab092984ea66",
+    "file": "nasa-determining-aircraft-weight.txt",
+    "bytes": 2639,
+    "sha256": "ae45dbcd37b1d5a978de439dd8f62a4f683e849cad9f3660d4fe50c414531f5f"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/center-of-gravity/",
+    "title": "Center of Gravity",
+    "source_hash": "3d6b073cec5ac854b9f39df83b57a577eaeba0f59d6f13d1678ac6d932a0b32d",
+    "file": "nasa-center-of-gravity.txt",
+    "bytes": 3396,
+    "sha256": "8f723016e9d73cc7f6542c24a93a5119732727e98da6a561d7691422dbfdbb8e"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-center-of-gravity/",
+    "title": "Aircraft Center of Gravity",
+    "source_hash": "79ccb8a8c20f402a951d9271b67f7c2904a59e103dabac8841ddc2fd6387e922",
+    "file": "nasa-aircraft-center-of-gravity.txt",
+    "bytes": 2713,
+    "sha256": "5508e0a00b0400f0cbb739d1e2b02f881650c075d7b26bbeeebae6f7d24c7340"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/weight-equation/",
+    "title": "Weight Equation",
+    "source_hash": "28b356df8081388016d0b96ac13ec2d0d3114e8a9daf9ac2daf0567741b28f0f",
+    "file": "nasa-weight-equation.txt",
+    "bytes": 2390,
+    "sha256": "1489e58428dd20ae6fa8d0039137570055331b821f2ab21d030577e6812c1249"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilsimstudent/",
+    "title": "Student Airfoil Interactive",
+    "source_hash": "1848ab3c5f213fa31154a4bef07f1ed5c93a2dfeb12f0f314854594314a1e0af",
+    "file": "nasa-foilsimstudent.txt",
+    "bytes": 5284,
+    "sha256": "f10aa3117711e46e883a07baaab60273c7cab25446ff04ce0438d0e9de2692dd"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton/",
+    "title": "Bernoulli and Newton",
+    "source_hash": "6d176240a113f47ec1ec276fb52b0fa6a7b51e7664da8b2a1ea91fde6e4e7849",
+    "file": "nasa-bernoulli-and-newton.txt",
+    "bytes": 6607,
+    "sha256": "2417905beb5a05ae84defd6a7cfd45a53b121eaf26353cae8d27e170e1511d6f"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilobj/",
+    "title": "Objects with Lift Interactive",
+    "source_hash": "8736a093a5195331035f2e234a3dea5e64f7a067f624f2a55ba4aa9b4425e24d",
+    "file": "nasa-foilobj.txt",
+    "bytes": 1482,
+    "sha256": "007934f990c5785a134de84772ad3339d977653413c7993048b30e03bf390805"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/shed-vorticity/",
+    "title": "Shed Vorticity",
+    "source_hash": "c05603d2a491e98e07acfb2fe93d8b03116e01aa8ba67d317be6b67292d745b2",
+    "file": "nasa-shed-vorticity.txt",
+    "bytes": 2044,
+    "sha256": "03337b179f78f1c66a9c5f3a43e7daa8883948a812d71880b87169415560c07e"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilw1/",
+    "title": "Equal Transit Theory Interactive",
+    "source_hash": "b5b806ef5113ecfc78139a0ddf6a7e1bf508b4a624a2f59cd2539aabd8d79bf2",
+    "file": "nasa-foilw1.txt",
+    "bytes": 1826,
+    "sha256": "cacd2096b35167eb4e57c5e9b98d8be77f642d3668d9a3a6d7b32df85a6294b5"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilw2/",
+    "title": "Skipping Stone Theory Interactive",
+    "source_hash": "e1c90b50c8995cf5817b20e3f6d3797477eed25ff0d1d495aa7a5e10a8d36c15",
+    "file": "nasa-foilw2.txt",
+    "bytes": 1727,
+    "sha256": "2c01ec6ec3b914d33f03fd2e217dc51b1e236cd8adcdf571b06d0987b602533b"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/venturi-theory/",
+    "title": "Venturi Theory",
+    "source_hash": "3a608f186442ee222f4d61f0881afc36d02cde68b25b013a573dff49cdb3cf52",
+    "file": "nasa-venturi-theory.txt",
+    "bytes": 2986,
+    "sha256": "d6f1c734eb03b8f52902c8d0b9afbad5660167d71eea06ac4aaf45453112e14f"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/factors-that-affect-lift/",
+    "title": "Factors That Affect Lift",
+    "source_hash": "36e5bd552900ed3316882b961859658e429ac5e2c5b83e2ed35e7281a03cd20f",
+    "file": "nasa-factors-that-affect-lift.txt",
+    "bytes": 1094,
+    "sha256": "7c99b7d3215c082267d48709b63030cd333fafed397ecf4f72b8d33ed2081135"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilshape/",
+    "title": "Effects of Shape on Lift Interactive",
+    "source_hash": "ff7346af3b886b26bd970c902912551c784116cf467d178e85b2e8f43dc35fea",
+    "file": "nasa-foilshape.txt",
+    "bytes": 1753,
+    "sha256": "6cd70400d329418768532a6b48fdc82c4dd31e2347eb3cc3333dbf0ef9ad26c1"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/effect-of-size-on-lift/",
+    "title": "Effect of Size on Lift",
+    "source_hash": "ce2e421d0d79015192fa730097cbccb48aea279fd60a9db05af7ee527ad5f574",
+    "file": "nasa-effect-of-size-on-lift.txt",
+    "bytes": 2383,
+    "sha256": "64f0f4f76a3d099ebdf272976ff07d73f79b843e845513469a8450ea67b0e557"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilinc/",
+    "title": "Fluid Dynamics Interactive",
+    "source_hash": "02bdb299aa18688d7edfba5277d700662607bb7249061ffca411a28b14a770a3",
+    "file": "nasa-foilinc.txt",
+    "bytes": 3873,
+    "sha256": "567ae5f4299215fc76994f8f5ea86389335f75878a68d345b848176411b75313"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/downwash-effects-on-lift/",
+    "title": "Downwash Effects on Lift",
+    "source_hash": "0375bca943f823ceb37c23b22bb71fc361a53f4d33b1b30e1a8aefbeb537b15c",
+    "file": "nasa-downwash-effects-on-lift.txt",
+    "bytes": 3340,
+    "sha256": "749e1955d601003edc3a31aad84449d6bdbca1d9723587b8f464816740934b70"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+    "title": "Lift Equation",
+    "source_hash": "f78ac1add3db858b3f6826252e231d31f2732c152b2a7b7e57462a1978185549",
+    "file": "nasa-lift-equation.txt",
+    "bytes": 1516,
+    "sha256": "1ba5dfb8e2df7c9e62e45fe2abff714a51672b3456bf1ce0942503fa6a938a21"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-coefficient/",
+    "title": "Lift Coefficient",
+    "source_hash": "aa7fe61059975ed66ce9841de1f728379a779b6a484b271741ae8b94a38b843c",
+    "file": "nasa-lift-coefficient.txt",
+    "bytes": 2569,
+    "sha256": "456be1b7f44dc874d2d6fbc478ca4a07dbe8d34387f1a76e80b6e2d35565d89f"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/factors-that-affect-drag/",
+    "title": "Factors that Affect Drag",
+    "source_hash": "0aedaa12878401a4c296ac26a823628298f6ac13e85222d58326fef0e3a81e31",
+    "file": "nasa-factors-that-affect-drag.txt",
+    "bytes": 2323,
+    "sha256": "8802ce7c22fcbe9b430cc2cc53d8f661178dcd833022ae1ebce77d8899023605"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/shape-effects-on-drag/",
+    "title": "Shape Effects on Drag",
+    "source_hash": "0e868a7bcbb0854ffd7678fa8d263d342bb7019c0805d6da6c180c2c53449ab4",
+    "file": "nasa-shape-effects-on-drag.txt",
+    "bytes": 2673,
+    "sha256": "55fd951cd7f9027ee5f77d9a47d6e64e06cf7145508246aee2fa7fa1bf45f545"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-on-a-sphere/",
+    "error": "curl exit 22"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/size-effects-on-drag/",
+    "title": "Size Effects on Drag",
+    "source_hash": "41ad9d82c4e2bce1185338d5527e38b794a01ac35994fca8c2f9071f63cc262c",
+    "file": "nasa-size-effects-on-drag.txt",
+    "bytes": 1940,
+    "sha256": "4cf06eaf3b45352c8579b02d44d9ec1a107dc5663611f3c3b48433ec0aacb765"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/inclination-effects-on-drag/",
+    "title": "Inclination Effects on Drag",
+    "source_hash": "1361059b8844495cde4cd6a9c9d1e94a69d606df9a8af7662f04383ea9ad769c",
+    "file": "nasa-inclination-effects-on-drag.txt",
+    "bytes": 3401,
+    "sha256": "7301638d78c3eb60bf9a6659b491f5febb5a62bc38f3437a0006283d90c9841c"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-measurement/",
+    "title": "Drag Measurement",
+    "source_hash": "19c0c5acac11e6843d9e0ecd1a8d31680a9e3d6dd796c691f6f7455cc2ac9c78",
+    "file": "nasa-drag-measurement.txt",
+    "bytes": 3249,
+    "sha256": "146fc593bc2e4c10dd87789cb0a63199d1d972389af617a0e94c28c69b9701a9"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+    "title": "Induced Drag Coefficient",
+    "source_hash": "90c670a7e8647a73ac66d2cc12e77818147f672c9d6753617111ee22c08a1651",
+    "file": "nasa-induced-drag-coefficient.txt",
+    "bytes": 3617,
+    "sha256": "8c6089a3b9a4e39152d3027981a24d057b05c42726fbabb37b6d9e66dd106518"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+    "title": "Drag Equation",
+    "source_hash": "3cc3f8bf15d21d7fc0d98fe17949b9903d5125d8bf1aa4cfe7c437ffa9c45497",
+    "file": "nasa-drag-equation.txt",
+    "bytes": 3138,
+    "sha256": "35b6cb99ec26cd8dfa135cde9ef2a1c29973699804d0ca627ee6272e5262bcfd"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-coefficient/",
+    "title": "Drag Coefficient",
+    "source_hash": "633793456aac00231260f21b59f8d867e584de583fe56b87bad6607988e80ce9",
+    "file": "nasa-drag-coefficient.txt",
+    "bytes": 4612,
+    "sha256": "fd9aa8cc36402db77e9230ffba6cc836eb388a5526e10fd256504302e6892959"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/",
+    "title": "Gliders",
+    "source_hash": "228fd81ff1c048004ac9ba0cc7d0455a3ecb9392ebb114c4220d381884c74994",
+    "file": "nasa-gliders.txt",
+    "bytes": 3031,
+    "sha256": "1cb4a579084c16b92ba2a88a54ab24fc53f527641be52bd53c32d78658380349"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/paper-airplanes-plans/",
+    "title": "Paper Airplanes Plans",
+    "source_hash": "1bb4a8f9651eb0357416e519bc157aade42911edc3754cc310debaf2898443ef",
+    "file": "nasa-paper-airplanes-plans.txt",
+    "bytes": 2979,
+    "sha256": "56162ad3f3e5f97383ba64c603a19be92d25e79cbd5eb1950b2073a672917228"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/fun-with-gliders/",
+    "title": "Fun with Gliders",
+    "source_hash": "1123e1e02e0cc29bbd451b3c0103782bf318863d98fc6f55774857c79ef1cc95",
+    "file": "nasa-fun-with-gliders.txt",
+    "bytes": 2079,
+    "sha256": "bc84299e50211500199c75f09dd0ed4828812768f3b35370d199079146ee9ae1"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/space-shuttle-as-a-glider/",
+    "title": "Space Shuttle as a Glider",
+    "source_hash": "7d609d0f16f2826f17edd2e971b2e55a776b6a0717c6ee7c190e587fb5921bc1",
+    "file": "nasa-space-shuttle-as-a-glider.txt",
+    "bytes": 1610,
+    "sha256": "f78af4cdcc9071ad2643fbbe78984103ad152ecf85bec108258e2fceddaa2ffc"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/three-forces-on-a-glider/",
+    "title": "Three Forces on a Glider",
+    "source_hash": "259eb9d7a136077cbe3cbae5e804a91a27e2e5a5d622347085bb98ec6df0f857",
+    "file": "nasa-three-forces-on-a-glider.txt",
+    "bytes": 3708,
+    "sha256": "29708e86e2dce329281f75b104664637921af3b312b29db6fe22fdc1598ad2fd"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+    "title": "Glide Angle",
+    "source_hash": "e6b96ac25b1e2f1881e17aa6d6b064c0c2e6c9f27b39c9ebcd719857ce65715f",
+    "file": "nasa-glide-angle.txt",
+    "bytes": 2538,
+    "sha256": "e1c4eb39c3b71a36ad588292958d7d54d279d9119dd1fbddd94a632cb48b25b8"
+  },
+  {
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/vector-balance-of-forces-glider/",
+    "title": "Vector Balance of Forces - Glider",
+    "source_hash": "3681f74e3fd579158297df483ed4a58bf79a39111389f4b1a823e49172db135f",
+    "file": "nasa-vector-balance-of-forces-glider.txt",
+    "bytes": 2860,
+    "sha256": "7b321fa6e75dc59aada1c8b69881b0d39a5d22780c440e91dc665e82213daa21"
+  }
+]

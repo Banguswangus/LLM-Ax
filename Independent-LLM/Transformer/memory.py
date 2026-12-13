@@ -19,7 +19,7 @@ def load_model():
     checkpoint = torch.load(path,map_location="cpu",weights_only=True)
     assert checkpoint["merges_sha256"]==sha((OUT/"merges.json").read_bytes())
     cfg = Config(**checkpoint["config"])
-    assert cfg==CFG
+    assert (cfg.vocab,cfg.context)==(CFG.vocab,CFG.context)
     model = Ax(cfg)
     model.load_state_dict(checkpoint["weights"])
     return model.cuda().eval().requires_grad_(False)
