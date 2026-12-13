@@ -1,4 +1,6 @@
-# Independent LLM tokenizer laboratory
+# LLM Ax
+
+Tokenizer research and experiments for LLM Ax.
 
 [V2 matched patch boundaries](Patch_Boundaries.md) compares tied BPE with four byte models on balanced natural text and includes replay commands.
 
