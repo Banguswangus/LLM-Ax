@@ -1,4 +1,6 @@
-# Next research decisions
+# Tokenizer research backlog
+
+See the [project roadmap](../ROADMAP.md) for current priorities. The original tokenizer proposals below preserve the reasoning behind earlier experiments. Their model-size targets and ordering are historical.
 
 The [matched-budget v2 trial](Patch_Boundaries.md) completed the first fixed-eight comparison below. The next priority is to isolate local decoder context while retaining the tied BPE control. A broader corpus and fresh evaluation split are still needed.
 

@@ -31,7 +31,9 @@ The new transfer set includes 79 pages, 236,977 bytes and 101,698 tokens, drawn 
 
 The 49M dense sample for “An airplane wing produces lift because” drifted into repetitive certification prose using seed 1977 and top-20 sampling. A single example and next-token loss provide limited evidence about coherent explanations. About 82% of the pilot training bytes were regulations. More capacity alone did little for engineering transfer here.
 
-## Recommendation
+## Original sizing recommendation
+
+The [project roadmap](../../ROADMAP.md) now prioritizes a controlled memory benchmark. The sizing recommendation below remains a candidate for later training.
 
 Target 335M for the first sustained experiment. Build a general-language and explanatory STEM foundation, then specialize on civil aviation engineering. Keep edition-sensitive references in dated retrieval storage. Assess explanatory coherence with held-out prompts, separate factual grading, rubric-based comparisons, and repetition checks. Before a multiday run, add streaming data shards and resumable checkpoints including optimizer, random state and data position. Measure a sustained segment before fixing the schedule.
 
