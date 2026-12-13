@@ -5,7 +5,49 @@
 <div class="grid"><section><h2>Inspect an encoding</h2><label>Vocabulary <select id="size"><option>4096</option><option>8192</option><option>16384</option><option selected>32768</option></select></label><label>UTF-8 input<textarea id="sample" maxlength="240">The sum ∑ is 42.</textarea></label><output id="info"></output><div id="chips" class="chips"></div><small>Each token shows its ID and bytes in hex. Entropy patches appear below.</small><pre id="patches"></pre></section>
 <section><h2>Flip codeword bits</h2><label>Token ID <input id="word" type="number" min="0" max="32767" value="42"></label><div id="bits" class="chips"></div><output id="syn"></output><p><small>Positions start at 1 on the left. Select a bit to flip it. Every single flip is correctable.</small></p><a href="/math">Read the mathematical specification</a></section></div>
 <section><h2>Experiment comparisons</h2><label>Measure <select id="view"><option value="heads">Token prediction</option><option value="timed">Equal training time</option><option value="codec">Standalone codecs</option><option value="patch">Byte prediction</option><option value="ngram">Trigram lookup</option></select></label> <label>Validation domain <select id="domain"><option>code</option><option>prose</option><option>math</option><option>multilingual</option><option>random</option></select></label><p id="note"></p><div class="scroll"><table id="table"></table></div></section></main>
+<section id="boundary-study">
+<h2>Matched patch boundaries</h2>
+<label>Training budget <select id="budget">
+<option value="equal_bytes">1 MiB per run</option>
+<option value="equal_time">3 seconds per run</option>
+<option value="curve">Learning curve by step</option>
+</select></label>
+<p>Mean held-out bits per byte across three seeds. Lower is better. Each 64-byte window has eight patches. Tied BPE scores its canonical token sequence.</p>
+<div class="scroll"><table id="boundary-table"></table></div>
+<small>The learning curves use the four byte models. Each pass through training takes 256 steps.</small>
+</section>
 <script>
+const study=document.getElementById('boundary-study');
+document.querySelector('main').prepend(study);
+const budget=document.getElementById('budget');
+const table=document.getElementById('boundary-table');
+const methods={'fixed8':'Fixed 8',high:'High entropy',low:'Low entropy',random:'Random cut','tied-bpe':'Tied BPE · 4K'};
+function showStudy(results){
+  const curve=budget.value==='curve';
+  const columns=curve?[128,256,512,768,1024,1536,2048]:['English-EWT','Spanish-AnCora','Chinese-GSD','Arabic-PADT','mean'];
+  const rows=[['Method',...(curve?columns:['English','Spanish','Chinese','Arabic','Mean'])]];
+  for(const [key,label] of Object.entries(methods)){
+    if(curve && key==='tied-bpe')continue;
+    const runs=[913,914,915].map(seed=>results[(curve?'curve-':'')+key+'-'+seed]);
+    rows.push([label,...columns.map(column=>{
+      const scores=runs.map(run=>curve?run.curve[column].mean:run.checkpoints[budget.value].scores[column]);
+      return (scores.reduce((a,b)=>a+b,0)/scores.length).toFixed(4);
+    })]);
+  }
+  table.replaceChildren(...rows.map((row,i)=>{
+    const tr=document.createElement('tr');
+    for(const value of row){
+      const cell=document.createElement(i?'td':'th');
+      cell.textContent=value;
+      tr.append(cell);
+    }
+    return tr;
+  }));
+}
+fetch('/boundaries').then(response=>response.json()).then(results=>{
+  budget.onchange=()=>showStudy(results);
+  showStudy(results);
+}).catch(()=>{table.textContent='The v2 run is incomplete or the dashboard server needs a restart.'});
 const el=id=>document.getElementById(id),get=async url=>{const r=await fetch(url);if(!r.ok)throw Error(r.statusText);return r.json()};let data,mask=0,ticket=0;
 async function inspect(){const id=++ticket,r=await get('/inspect?'+new URLSearchParams({text:el('sample').value,size:el('size').value}));if(id!==ticket)return;el('info').textContent=r.bytes+' bytes · '+r.tokens.length+' tokens · '+(r.exact?'exact round trip':'reconstruction failed');el('chips').replaceChildren(...r.tokens.map(([i,h])=>{const s=document.createElement('span');s.className='chip';s.textContent=i+' | '+h;return s}));el('patches').textContent=r.patches.join('   /   ')}
 async function ecc(){if(!el('word').value||!el('word').validity.valid)return;const r=await get('/ecc?'+new URLSearchParams({id:el('word').value,mask}));el('syn').textContent='Syndrome '+r.syndrome+' · decoded '+(r.decoded<0?'uncorrectable':r.decoded);el('bits').replaceChildren(...r.bits.map((v,i)=>{const b=document.createElement('button');b.textContent=v;b.title='Position '+(i+1);b.setAttribute('aria-label','Flip position '+(i+1));b.setAttribute('aria-pressed',!!(mask&(1<<i)));b.onclick=()=>{mask^=1<<i;ecc()};return b}))}

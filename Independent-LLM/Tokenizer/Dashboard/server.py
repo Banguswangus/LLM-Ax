@@ -9,6 +9,7 @@ from ..BPE_Baseline.codec import Codec
 from ..Error_Correction.hamming import Hamming, integer
 from ..Entropy_Patching.patch import patch
 from ..Experiments.data import OUT,ROOT
+from ..Experiments.boundary_data import OUT as BOUNDARY_OUT
 
 def read(name):
     return json.loads((OUT/name).read_text(encoding='utf8'))
@@ -28,6 +29,9 @@ class Handler(BaseHTTPRequestHandler):
                 return self.obj({p.stem:read(p.name) for p in sorted(OUT.glob('*.json')) if p.stem not in {'merges','corpus','entropy','codebook'}})
             if url.path=='/math':
                 return self.reply((ROOT/'Mathematical_Specification.md').read_bytes(),'text/plain')
+            if url.path=='/boundaries':
+                files = sorted(BOUNDARY_OUT.glob('*-[0-9]*.json'))
+                return self.obj({p.stem:json.loads(p.read_text()) for p in files})
             if url.path=='/inspect':
                 raw=q.get('text',[''])[0].encode()[:1024]
                 size=int(q.get('size',['4096'])[0])

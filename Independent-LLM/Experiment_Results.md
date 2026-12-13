@@ -1,5 +1,7 @@
 # Tokenizer experiments · v1
 
+The [v2 follow-up](Patch_Boundaries.md) controls the patch count exactly and repeats the study across four languages and three seeds.
+
 **The tied categorical head learned the most per measured GPU-second on this machine.** The strongest alternative was a normalized two-stage head. It won the single-seed comparison at matched estimated dense arithmetic, then lost all three equal-time trials. The choice of budget changes the engineering decision.
 
 ## Predicting the next BPE token

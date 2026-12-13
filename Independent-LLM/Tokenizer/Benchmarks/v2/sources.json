@@ -1,0 +1,62 @@
+{
+  "English-EWT": {
+    "train": {
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.15/en_ewt-ud-train.conllu",
+      "sha256": "a049fc40822e21593ff89ccd0a4b081443f09fae71b61f813c624aa598f6c566"
+    },
+    "test": {
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.15/en_ewt-ud-test.conllu",
+      "sha256": "0612e45914359e4b36d187ef2bfeaf66fc8933210925be985c5fbf6a9e311036"
+    },
+    "removed_test_sentences": 93,
+    "slice_sha256": [
+      "7e1887cf8266d9c8a87f610eb5f586892e0ed86feb8e48849c3babb8b92a624d",
+      "be15ab3da60e3a0baf588f15ba6406d555c3948f05ff3e4734c01dd507d8f826"
+    ]
+  },
+  "Spanish-AnCora": {
+    "train": {
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-AnCora/r2.15/es_ancora-ud-train.conllu",
+      "sha256": "e0d6b9d48da565000f774ce013ddd93db59a615e96a281853248f009f111a01e"
+    },
+    "test": {
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-AnCora/r2.15/es_ancora-ud-test.conllu",
+      "sha256": "2a24316503a56e171f07b38cf2ec13c22e3b62a337c6dbf2d9d1a54ada2b012b"
+    },
+    "removed_test_sentences": 5,
+    "slice_sha256": [
+      "9a21f3ecf9c290b9e244567968cca84a933bf5a3bff08c56d930753e3ce28bd3",
+      "a692e66c3a0a3ef126f58718ea5040995396ef90e40abd5c4242dadfe0ef9e62"
+    ]
+  },
+  "Chinese-GSD": {
+    "train": {
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.15/zh_gsd-ud-train.conllu",
+      "sha256": "4d1c91109b90deb44037387b67337683f3dd8372dd6e2e09a63eaceccfea6a7e"
+    },
+    "test": {
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.15/zh_gsd-ud-test.conllu",
+      "sha256": "b4984c1d8434c866c3b4e32906c941db274942ed0cde6af783939cfbeca68c99"
+    },
+    "removed_test_sentences": 0,
+    "slice_sha256": [
+      "b5752300abfa6471e1d01178cdb9641365f7114d8106610e2c7b2fee735e75a3",
+      "a3d1c148cfb957435ec241321e966dbd759e875e83f854ed98c2cf2b37776437"
+    ]
+  },
+  "Arabic-PADT": {
+    "train": {
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PADT/r2.15/ar_padt-ud-train.conllu",
+      "sha256": "f17d622ec46e34d0839551dbe1ec879eaa48d168f3c06e566674c34462d0fe61"
+    },
+    "test": {
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PADT/r2.15/ar_padt-ud-test.conllu",
+      "sha256": "aeb58c1597411fa746c946d6d16b30b7a6bce442a5b73f4f27c11d26589ceaf4"
+    },
+    "removed_test_sentences": 15,
+    "slice_sha256": [
+      "c1a386174b3b24f06972ed42b030242901112b9c023331788cfe97afe0f27281",
+      "76f9ad884d4f4f4392c35c6405996aeb2d8e8ededab70f3a2ff246ed115ae075"
+    ]
+  }
+}

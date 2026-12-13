@@ -1,5 +1,7 @@
 # Independent LLM tokenizer laboratory
 
+[V2 matched patch boundaries](Patch_Boundaries.md) compares tied BPE with four byte models on balanced natural text and includes replay commands.
+
 [Results](Experiment_Results.md) · [Mathematics and worked examples](Mathematical_Specification.md) · [Literature and provenance](Research_Journal.md) · [Design decisions](Design_Decisions.md) · [Roadmap](Master_Roadmap.md)
 
 ## Local dashboard
